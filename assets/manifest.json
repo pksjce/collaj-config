@@ -1,5 +1,8 @@
 {
-  "version": 33,
+  "version": 35,
+  "freeTier": {
+    "stickers": {}
+  },
   "baseURL": "https://raw.githubusercontent.com/pksjce/collaj-config/main/assets",
   "stickers": {
     "categories": [
@@ -848,12 +851,12 @@
         "subfolder": "stickers/Barcodes",
         "gridStyle": "square",
         "files": [
-          "100%_cutie_aged.png",
-          "100%_cutie_blue.png",
-          "100%_cutie_classic.png",
-          "100%_cutie_inverted.png",
-          "100%_cutie_mini.png",
-          "100%_cutie_pink.png",
+          "100_cutie_aged.png",
+          "100_cutie_blue.png",
+          "100_cutie_classic.png",
+          "100_cutie_inverted.png",
+          "100_cutie_mini.png",
+          "100_cutie_pink.png",
           "best_before_never_aged.png",
           "best_before_never_blue.png",
           "best_before_never_classic.png",
@@ -1519,27 +1522,7 @@
           "letter_v3_96.png",
           "letter_v3_97.png",
           "letter_v3_98.png",
-          "letter_v3_99.png",
-          "upper_D_v10.png",
-          "upper_D_v11.png",
-          "upper_D_v7.png",
-          "upper_D_v9.png",
-          "upper_D_v8.png",
-          "upper_J_v10.png",
-          "upper_J_v11.png",
-          "upper_J_v12.png",
-          "upper_J_v13.png",
-          "upper_J_v9.png",
-          "upper_O_v10.png",
-          "upper_O_v11.png",
-          "upper_O_v7.png",
-          "upper_O_v8.png",
-          "upper_O_v9.png",
-          "upper_U_v10.png",
-          "upper_U_v11.png",
-          "upper_U_v12.png",
-          "upper_U_v8.png",
-          "upper_U_v9.png"
+          "letter_v3_99.png"
         ]
       },
       {
