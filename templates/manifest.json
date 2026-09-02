@@ -1,5 +1,8 @@
 {
-  "version": 28,
+  "version": 29,
+  "freeTier": {
+    "templates": {}
+  },
   "baseURL": "https://raw.githubusercontent.com/pksjce/collaj-config/main/templates/",
   "templates": [
     {
@@ -8,7 +11,8 @@
       "recipeFile": "creamsoda-diary/recipe.json",
       "thumbnailFile": "creamsoda-diary/thumbnail.png",
       "pageCount": 3,
-      "category": "Y2K"
+      "category": "Y2K",
+      "tileFile": "creamsoda-diary/tile.jpg"
     },
     {
       "id": "weekend-roundup",
@@ -16,7 +20,8 @@
       "recipeFile": "weekend-roundup/recipe.json",
       "thumbnailFile": "weekend-roundup/thumbnail.png",
       "pageCount": 1,
-      "category": "Weekend"
+      "category": "Weekend",
+      "tileFile": "weekend-roundup/tile.jpg"
     },
     {
       "id": "weekend-flashback",
@@ -24,7 +29,8 @@
       "recipeFile": "weekend-flashback/recipe.json",
       "thumbnailFile": "weekend-flashback/thumbnail.png",
       "pageCount": 1,
-      "category": "Weekend"
+      "category": "Weekend",
+      "tileFile": "weekend-flashback/tile.jpg"
     },
     {
       "id": "weekend-story",
@@ -32,7 +38,8 @@
       "recipeFile": "weekend-story/recipe.json",
       "thumbnailFile": "weekend-story/thumbnail.png",
       "pageCount": 1,
-      "category": "Weekend"
+      "category": "Weekend",
+      "tileFile": "weekend-story/tile.jpg"
     },
     {
       "id": "weekend-playlist",
@@ -40,7 +47,8 @@
       "recipeFile": "weekend-playlist/recipe.json",
       "thumbnailFile": "weekend-playlist/thumbnail.png",
       "pageCount": 1,
-      "category": "Weekend"
+      "category": "Weekend",
+      "tileFile": "weekend-playlist/tile.jpg"
     },
     {
       "id": "travel-diary",
@@ -48,7 +56,8 @@
       "recipeFile": "travel-diary/recipe.json",
       "thumbnailFile": "travel-diary/thumbnail.png",
       "pageCount": 1,
-      "category": "Travel"
+      "category": "Travel",
+      "tileFile": "travel-diary/tile.jpg"
     },
     {
       "id": "trip-scrapbook",
@@ -56,7 +65,8 @@
       "recipeFile": "trip-scrapbook/recipe.json",
       "thumbnailFile": "trip-scrapbook/thumbnail.png",
       "pageCount": 3,
-      "category": "Travel"
+      "category": "Travel",
+      "tileFile": "trip-scrapbook/tile.jpg"
     },
     {
       "id": "once-always",
@@ -64,7 +74,8 @@
       "recipeFile": "once-always/recipe.json",
       "thumbnailFile": "once-always/thumbnail.png",
       "pageCount": 1,
-      "category": "Travel"
+      "category": "Travel",
+      "tileFile": "once-always/tile.jpg"
     },
     {
       "id": "our-first-year",
@@ -72,7 +83,8 @@
       "recipeFile": "our-first-year/recipe.json",
       "thumbnailFile": "our-first-year/thumbnail.png",
       "pageCount": 1,
-      "category": "Memories"
+      "category": "Memories",
+      "tileFile": "our-first-year/tile.jpg"
     },
     {
       "id": "photo-book",
@@ -80,7 +92,8 @@
       "recipeFile": "photo-book/recipe.json",
       "thumbnailFile": "photo-book/thumbnail.png",
       "pageCount": 1,
-      "category": "Memories"
+      "category": "Memories",
+      "tileFile": "photo-book/tile.jpg"
     },
     {
       "id": "june-roundup-journal",
@@ -88,7 +101,8 @@
       "recipeFile": "june-roundup-journal/recipe.json",
       "thumbnailFile": "june-roundup-journal/thumbnail.png",
       "pageCount": 2,
-      "category": "Journals"
+      "category": "Journals",
+      "tileFile": "june-roundup-journal/tile.jpg"
     },
     {
       "id": "journaling-spread",
@@ -96,7 +110,8 @@
       "recipeFile": "journaling-spread/recipe.json",
       "thumbnailFile": "journaling-spread/thumbnail.png",
       "pageCount": 2,
-      "category": "Journals"
+      "category": "Journals",
+      "tileFile": "journaling-spread/tile.jpg"
     },
     {
       "id": "pinned-note",
@@ -104,7 +119,8 @@
       "recipeFile": "pinned-note/recipe.json",
       "thumbnailFile": "pinned-note/thumbnail.png",
       "pageCount": 1,
-      "category": "Journals"
+      "category": "Journals",
+      "tileFile": "pinned-note/tile.jpg"
     },
     {
       "id": "reels-feed",
@@ -112,7 +128,8 @@
       "recipeFile": "reels-feed/recipe.json",
       "thumbnailFile": "reels-feed/thumbnail.png",
       "pageCount": 1,
-      "category": "Grids"
+      "category": "Grids",
+      "tileFile": "reels-feed/tile.jpg"
     },
     {
       "id": "honeycomb-cluster",
@@ -120,7 +137,8 @@
       "recipeFile": "honeycomb-cluster/recipe.json",
       "thumbnailFile": "honeycomb-cluster/thumbnail.png",
       "pageCount": 1,
-      "category": "Grids"
+      "category": "Grids",
+      "tileFile": "honeycomb-cluster/tile.jpg"
     },
     {
       "id": "honeycomb-column",
@@ -128,7 +146,8 @@
       "recipeFile": "honeycomb-column/recipe.json",
       "thumbnailFile": "honeycomb-column/thumbnail.png",
       "pageCount": 1,
-      "category": "Grids"
+      "category": "Grids",
+      "tileFile": "honeycomb-column/tile.jpg"
     },
     {
       "id": "heart-grid",
@@ -136,7 +155,8 @@
       "recipeFile": "heart-grid/recipe.json",
       "thumbnailFile": "heart-grid/thumbnail.png",
       "pageCount": 1,
-      "category": "Grids"
+      "category": "Grids",
+      "tileFile": "heart-grid/tile.jpg"
     },
     {
       "id": "photo-dump",
@@ -144,7 +164,8 @@
       "recipeFile": "photo-dump/recipe.json",
       "thumbnailFile": "photo-dump/thumbnail.png",
       "pageCount": 1,
-      "category": "Grids"
+      "category": "Grids",
+      "tileFile": "photo-dump/tile.jpg"
     },
     {
       "id": "city-paris",
@@ -152,7 +173,8 @@
       "recipeFile": "city-paris/recipe.json",
       "thumbnailFile": "city-paris/thumbnail.png",
       "pageCount": 1,
-      "category": "Cities"
+      "category": "Cities",
+      "tileFile": "city-paris/tile.jpg"
     },
     {
       "id": "city-paris-split",
@@ -160,7 +182,8 @@
       "recipeFile": "city-paris-split/recipe.json",
       "thumbnailFile": "city-paris-split/thumbnail.png",
       "pageCount": 1,
-      "category": "Cities"
+      "category": "Cities",
+      "tileFile": "city-paris-split/tile.jpg"
     },
     {
       "id": "city-london",
@@ -168,7 +191,8 @@
       "recipeFile": "city-london/recipe.json",
       "thumbnailFile": "city-london/thumbnail.png",
       "pageCount": 1,
-      "category": "Cities"
+      "category": "Cities",
+      "tileFile": "city-london/tile.jpg"
     },
     {
       "id": "city-london-split",
@@ -176,7 +200,8 @@
       "recipeFile": "city-london-split/recipe.json",
       "thumbnailFile": "city-london-split/thumbnail.png",
       "pageCount": 1,
-      "category": "Cities"
+      "category": "Cities",
+      "tileFile": "city-london-split/tile.jpg"
     },
     {
       "id": "city-berlin",
@@ -184,7 +209,8 @@
       "recipeFile": "city-berlin/recipe.json",
       "thumbnailFile": "city-berlin/thumbnail.png",
       "pageCount": 1,
-      "category": "Cities"
+      "category": "Cities",
+      "tileFile": "city-berlin/tile.jpg"
     },
     {
       "id": "city-berlin-split",
@@ -192,7 +218,8 @@
       "recipeFile": "city-berlin-split/recipe.json",
       "thumbnailFile": "city-berlin-split/thumbnail.png",
       "pageCount": 1,
-      "category": "Cities"
+      "category": "Cities",
+      "tileFile": "city-berlin-split/tile.jpg"
     },
     {
       "id": "city-new-york",
@@ -200,7 +227,8 @@
       "recipeFile": "city-new-york/recipe.json",
       "thumbnailFile": "city-new-york/thumbnail.png",
       "pageCount": 1,
-      "category": "Cities"
+      "category": "Cities",
+      "tileFile": "city-new-york/tile.jpg"
     },
     {
       "id": "city-new-york-split",
@@ -208,7 +236,8 @@
       "recipeFile": "city-new-york-split/recipe.json",
       "thumbnailFile": "city-new-york-split/thumbnail.png",
       "pageCount": 1,
-      "category": "Cities"
+      "category": "Cities",
+      "tileFile": "city-new-york-split/tile.jpg"
     },
     {
       "id": "city-rome",
@@ -216,7 +245,8 @@
       "recipeFile": "city-rome/recipe.json",
       "thumbnailFile": "city-rome/thumbnail.png",
       "pageCount": 1,
-      "category": "Cities"
+      "category": "Cities",
+      "tileFile": "city-rome/tile.jpg"
     },
     {
       "id": "city-rome-split",
@@ -224,7 +254,8 @@
       "recipeFile": "city-rome-split/recipe.json",
       "thumbnailFile": "city-rome-split/thumbnail.png",
       "pageCount": 1,
-      "category": "Cities"
+      "category": "Cities",
+      "tileFile": "city-rome-split/tile.jpg"
     },
     {
       "id": "city-tokyo",
@@ -232,7 +263,8 @@
       "recipeFile": "city-tokyo/recipe.json",
       "thumbnailFile": "city-tokyo/thumbnail.png",
       "pageCount": 1,
-      "category": "Cities"
+      "category": "Cities",
+      "tileFile": "city-tokyo/tile.jpg"
     },
     {
       "id": "city-tokyo-split",
@@ -240,7 +272,8 @@
       "recipeFile": "city-tokyo-split/recipe.json",
       "thumbnailFile": "city-tokyo-split/thumbnail.png",
       "pageCount": 1,
-      "category": "Cities"
+      "category": "Cities",
+      "tileFile": "city-tokyo-split/tile.jpg"
     },
     {
       "id": "character-moodboard",
@@ -248,7 +281,8 @@
       "recipeFile": "character-moodboard/recipe.json",
       "thumbnailFile": "character-moodboard/thumbnail.png",
       "pageCount": 1,
-      "category": "Moodboards"
+      "category": "Moodboards",
+      "tileFile": "character-moodboard/tile.jpg"
     },
     {
       "id": "tv-quote-card",
@@ -256,7 +290,8 @@
       "recipeFile": "tv-quote-card/recipe.json",
       "thumbnailFile": "tv-quote-card/thumbnail.png",
       "pageCount": 1,
-      "category": "Bookish"
+      "category": "Bookish",
+      "tileFile": "tv-quote-card/tile.jpg"
     },
     {
       "id": "gilded-gallery",
@@ -264,7 +299,8 @@
       "recipeFile": "gilded-gallery/recipe.json",
       "thumbnailFile": "gilded-gallery/thumbnail.png",
       "pageCount": 1,
-      "category": "Bookish"
+      "category": "Bookish",
+      "tileFile": "gilded-gallery/tile.jpg"
     },
     {
       "id": "phone-diptych",
@@ -272,7 +308,8 @@
       "recipeFile": "phone-diptych/recipe.json",
       "thumbnailFile": "phone-diptych/thumbnail.png",
       "pageCount": 1,
-      "category": "Bookish"
+      "category": "Bookish",
+      "tileFile": "phone-diptych/tile.jpg"
     }
   ]
 }
