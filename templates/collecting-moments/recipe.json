@@ -1,0 +1,343 @@
+{
+  "schemaVersion": 1,
+  "name": "Collecting Moments",
+  "canvasSize": "portrait4x5",
+  "pageCount": 1,
+  "background": {
+    "solidColor": {
+      "hex": "3F6E9C"
+    }
+  },
+  "pageBackgrounds": [
+    {
+      "solidColor": {
+        "hex": "3F6E9C"
+      }
+    }
+  ],
+  "layers": [
+    {
+      "id": "70BBFF2D-AFA0-455E-AD9A-E7E05C922510",
+      "transform": {
+        "x": 0.0,
+        "y": 0.0,
+        "scale": 1.66667,
+        "rotation": 0.0,
+        "canvasRefWidth": 362.0
+      },
+      "isFlippedH": false,
+      "isFlippedV": false,
+      "isSlot": true,
+      "isTextLayer": false,
+      "zIndex": 0,
+      "slotId": "70BBFF2D-AFA0-455E-AD9A-E7E05C922510",
+      "slotAspectW": 362.0,
+      "slotAspectH": 452.5,
+      "slotShape": "rectangle"
+    },
+    {
+      "id": "25156A9E-3E9B-4B0A-AF91-CF012F2B9534",
+      "transform": {
+        "x": 0.0,
+        "y": -170.94,
+        "scale": 1.0,
+        "rotation": -0.0524,
+        "canvasRefWidth": 362.0
+      },
+      "isFlippedH": false,
+      "isFlippedV": false,
+      "isSlot": false,
+      "isTextLayer": true,
+      "zIndex": 1,
+      "text": "collecting",
+      "fontName": "Sacramento-Regular",
+      "fontSize": 32.18,
+      "textColor": "FFFFFF",
+      "textWidth": 234.6,
+      "textAlignment": 1,
+      "textBackgroundOpacity": 1.0,
+      "textEffect": {
+        "shadow": "softDrop",
+        "shadowColorHex": "1A2A3A",
+        "shadowOffsetX": 1,
+        "shadowOffsetY": 2,
+        "shadowBlur": 5
+      }
+    },
+    {
+      "id": "511B37C5-9BE6-4A2F-B269-E1708596EE59",
+      "transform": {
+        "x": 0.0,
+        "y": -130.72,
+        "scale": 1.0,
+        "rotation": -0.0349,
+        "canvasRefWidth": 362.0
+      },
+      "isFlippedH": false,
+      "isFlippedV": false,
+      "isSlot": false,
+      "isTextLayer": true,
+      "zIndex": 2,
+      "text": "moments.",
+      "fontName": "BricolageGrotesque-ExtraBold",
+      "fontSize": 50.28,
+      "textColor": "FFFFFF",
+      "textWidth": 301.7,
+      "textAlignment": 1,
+      "textBackgroundOpacity": 1.0,
+      "textEffect": {
+        "shadow": "softDrop",
+        "shadowColorHex": "1A2A3A",
+        "shadowOffsetX": 1,
+        "shadowOffsetY": 2,
+        "shadowBlur": 5
+      }
+    },
+    {
+      "id": "7252E7AC-3591-44E6-B888-65E16F5A31AA",
+      "transform": {
+        "x": -90.5,
+        "y": -33.52,
+        "scale": 0.37037,
+        "rotation": -0.0436,
+        "canvasRefWidth": 362.0
+      },
+      "isFlippedH": false,
+      "isFlippedV": false,
+      "isSlot": false,
+      "isTextLayer": false,
+      "zIndex": 3,
+      "isLocked": true,
+      "bundledImageFileName": "stickers/StampKit/stamp_white.png"
+    },
+    {
+      "id": "FEBF115F-D3EE-40A1-B037-1C6D43532182",
+      "transform": {
+        "x": -90.5,
+        "y": -33.52,
+        "scale": 0.30864,
+        "rotation": -0.0436,
+        "canvasRefWidth": 362.0
+      },
+      "isFlippedH": false,
+      "isFlippedV": false,
+      "isSlot": true,
+      "isTextLayer": false,
+      "zIndex": 4,
+      "slotId": "FEBF115F-D3EE-40A1-B037-1C6D43532182",
+      "slotAspectW": 67.04,
+      "slotAspectH": 83.8,
+      "slotShape": "rectangle"
+    },
+    {
+      "id": "AC34D20C-F7BB-44EB-9DAB-87BEA2A612AD",
+      "transform": {
+        "x": 0.0,
+        "y": -38.55,
+        "scale": 0.37037,
+        "rotation": 0.0349,
+        "canvasRefWidth": 362.0
+      },
+      "isFlippedH": false,
+      "isFlippedV": false,
+      "isSlot": false,
+      "isTextLayer": false,
+      "zIndex": 5,
+      "isLocked": true,
+      "bundledImageFileName": "stickers/StampKit/stamp_white.png"
+    },
+    {
+      "id": "4B405333-E762-40AA-AD6A-FACC6F7F6AEB",
+      "transform": {
+        "x": 0.0,
+        "y": -38.55,
+        "scale": 0.30864,
+        "rotation": 0.0349,
+        "canvasRefWidth": 362.0
+      },
+      "isFlippedH": false,
+      "isFlippedV": false,
+      "isSlot": true,
+      "isTextLayer": false,
+      "zIndex": 6,
+      "slotId": "4B405333-E762-40AA-AD6A-FACC6F7F6AEB",
+      "slotAspectW": 67.04,
+      "slotAspectH": 83.8,
+      "slotShape": "rectangle"
+    },
+    {
+      "id": "249EF171-AE61-479D-9167-6A76739FDC61",
+      "transform": {
+        "x": 90.5,
+        "y": -32.51,
+        "scale": 0.37037,
+        "rotation": -0.0262,
+        "canvasRefWidth": 362.0
+      },
+      "isFlippedH": false,
+      "isFlippedV": false,
+      "isSlot": false,
+      "isTextLayer": false,
+      "zIndex": 7,
+      "isLocked": true,
+      "bundledImageFileName": "stickers/StampKit/stamp_white.png"
+    },
+    {
+      "id": "89FD91B4-843A-452C-A202-BB8A23B478CC",
+      "transform": {
+        "x": 90.5,
+        "y": -32.51,
+        "scale": 0.30864,
+        "rotation": -0.0262,
+        "canvasRefWidth": 362.0
+      },
+      "isFlippedH": false,
+      "isFlippedV": false,
+      "isSlot": true,
+      "isTextLayer": false,
+      "zIndex": 8,
+      "slotId": "89FD91B4-843A-452C-A202-BB8A23B478CC",
+      "slotAspectW": 67.04,
+      "slotAspectH": 83.8,
+      "slotShape": "rectangle"
+    },
+    {
+      "id": "582FFAB9-840D-4F4B-898B-C366EC4BEB2A",
+      "transform": {
+        "x": -89.83,
+        "y": 77.09,
+        "scale": 0.37037,
+        "rotation": 0.0262,
+        "canvasRefWidth": 362.0
+      },
+      "isFlippedH": false,
+      "isFlippedV": false,
+      "isSlot": false,
+      "isTextLayer": false,
+      "zIndex": 9,
+      "isLocked": true,
+      "bundledImageFileName": "stickers/StampKit/stamp_white.png"
+    },
+    {
+      "id": "42DED4C5-CF85-42C8-8A33-B6432D1E8798",
+      "transform": {
+        "x": -89.83,
+        "y": 77.09,
+        "scale": 0.30864,
+        "rotation": 0.0262,
+        "canvasRefWidth": 362.0
+      },
+      "isFlippedH": false,
+      "isFlippedV": false,
+      "isSlot": true,
+      "isTextLayer": false,
+      "zIndex": 10,
+      "slotId": "42DED4C5-CF85-42C8-8A33-B6432D1E8798",
+      "slotAspectW": 67.04,
+      "slotAspectH": 83.8,
+      "slotShape": "rectangle"
+    },
+    {
+      "id": "A391540D-854B-4907-B043-CD1B6E3D5637",
+      "transform": {
+        "x": 0.0,
+        "y": 81.45,
+        "scale": 0.37037,
+        "rotation": -0.0349,
+        "canvasRefWidth": 362.0
+      },
+      "isFlippedH": false,
+      "isFlippedV": false,
+      "isSlot": false,
+      "isTextLayer": false,
+      "zIndex": 11,
+      "isLocked": true,
+      "bundledImageFileName": "stickers/StampKit/stamp_white.png"
+    },
+    {
+      "id": "6409BD0F-3BB3-4496-865C-53829DEAB5C7",
+      "transform": {
+        "x": 0.0,
+        "y": 81.45,
+        "scale": 0.30864,
+        "rotation": -0.0349,
+        "canvasRefWidth": 362.0
+      },
+      "isFlippedH": false,
+      "isFlippedV": false,
+      "isSlot": true,
+      "isTextLayer": false,
+      "zIndex": 12,
+      "slotId": "6409BD0F-3BB3-4496-865C-53829DEAB5C7",
+      "slotAspectW": 67.04,
+      "slotAspectH": 83.8,
+      "slotShape": "rectangle"
+    },
+    {
+      "id": "F7F7AEAC-171A-4CC6-8B4F-F0786A1A1DE9",
+      "transform": {
+        "x": 89.83,
+        "y": 75.42,
+        "scale": 0.37037,
+        "rotation": 0.0436,
+        "canvasRefWidth": 362.0
+      },
+      "isFlippedH": false,
+      "isFlippedV": false,
+      "isSlot": false,
+      "isTextLayer": false,
+      "zIndex": 13,
+      "isLocked": true,
+      "bundledImageFileName": "stickers/StampKit/stamp_white.png"
+    },
+    {
+      "id": "BDC5405E-E5E4-4DA1-82C6-1D9C3CA0553B",
+      "transform": {
+        "x": 89.83,
+        "y": 75.42,
+        "scale": 0.30864,
+        "rotation": 0.0436,
+        "canvasRefWidth": 362.0
+      },
+      "isFlippedH": false,
+      "isFlippedV": false,
+      "isSlot": true,
+      "isTextLayer": false,
+      "zIndex": 14,
+      "slotId": "BDC5405E-E5E4-4DA1-82C6-1D9C3CA0553B",
+      "slotAspectW": 67.04,
+      "slotAspectH": 83.8,
+      "slotShape": "rectangle"
+    },
+    {
+      "id": "16E4269A-24C9-488A-B9BC-504A30074F87",
+      "transform": {
+        "x": 0.0,
+        "y": 152.51,
+        "scale": 1.0,
+        "rotation": -0.0349,
+        "canvasRefWidth": 362.0
+      },
+      "isFlippedH": false,
+      "isFlippedV": false,
+      "isSlot": false,
+      "isTextLayer": true,
+      "zIndex": 15,
+      "text": "from somewhere lovely",
+      "fontName": "Sacramento-Regular",
+      "fontSize": 21.45,
+      "textColor": "FFFFFF",
+      "textWidth": 268.1,
+      "textAlignment": 1,
+      "textBackgroundOpacity": 1.0,
+      "textEffect": {
+        "shadow": "softDrop",
+        "shadowColorHex": "1A2A3A",
+        "shadowOffsetX": 1,
+        "shadowOffsetY": 2,
+        "shadowBlur": 5
+      }
+    }
+  ],
+  "rescalesToCanvas": true
+}

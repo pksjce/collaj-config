@@ -1,5 +1,5 @@
 {
-  "version": 30,
+  "version": 31,
   "freeTier": {
     "templates": {}
   },
@@ -13,6 +13,33 @@
       "pageCount": 3,
       "category": "Travel",
       "tileFile": "collecting-stamps/tile.jpg"
+    },
+    {
+      "id": "postcard-stamps",
+      "name": "Postcard Stamps",
+      "recipeFile": "postcard-stamps/recipe.json",
+      "thumbnailFile": "postcard-stamps/thumbnail.png",
+      "pageCount": 3,
+      "category": "Travel",
+      "tileFile": "postcard-stamps/tile.jpg"
+    },
+    {
+      "id": "collecting-moments",
+      "name": "Collecting Moments",
+      "recipeFile": "collecting-moments/recipe.json",
+      "thumbnailFile": "collecting-moments/thumbnail.png",
+      "pageCount": 1,
+      "category": "Travel",
+      "tileFile": "collecting-moments/tile.jpg"
+    },
+    {
+      "id": "polka-dot-diary",
+      "name": "Polka Dot Diary",
+      "recipeFile": "polka-dot-diary/recipe.json",
+      "thumbnailFile": "polka-dot-diary/thumbnail.png",
+      "pageCount": 1,
+      "category": "Journals",
+      "tileFile": "polka-dot-diary/tile.jpg"
     },
     {
       "id": "creamsoda-diary",

@@ -1,0 +1,241 @@
+{
+  "schemaVersion": 1,
+  "name": "Polka Dot Diary",
+  "canvasSize": "portrait4x5",
+  "pageCount": 1,
+  "background": {
+    "solidColor": {
+      "hex": "FBF8F1"
+    }
+  },
+  "pageBackgrounds": [
+    {
+      "solidColor": {
+        "hex": "FBF8F1"
+      }
+    }
+  ],
+  "layers": [
+    {
+      "id": "35E889B6-6625-4191-94D0-33EFB816404C",
+      "transform": {
+        "x": 0.0,
+        "y": 0.0,
+        "scale": 1.66667,
+        "rotation": 0.0,
+        "canvasRefWidth": 362.0
+      },
+      "isFlippedH": false,
+      "isFlippedV": false,
+      "isSlot": false,
+      "isTextLayer": false,
+      "zIndex": 0,
+      "isLocked": true,
+      "bundledImageFileName": "stickers/StampKit/polka_dots.png"
+    },
+    {
+      "id": "C8D72BD0-A934-463D-A87C-2B9359924337",
+      "transform": {
+        "x": -77.09,
+        "y": -93.85,
+        "scale": 0.67901,
+        "rotation": 0.0,
+        "canvasRefWidth": 362.0
+      },
+      "isFlippedH": false,
+      "isFlippedV": false,
+      "isSlot": false,
+      "isTextLayer": false,
+      "zIndex": 1,
+      "isLocked": true,
+      "bundledImageFileName": "stickers/StampKit/booth_frame.png"
+    },
+    {
+      "id": "0AB81AC1-D2A4-4B6B-83D2-12673A183110",
+      "transform": {
+        "x": -112.79,
+        "y": -137.93,
+        "scale": 0.30864,
+        "rotation": 0.0,
+        "canvasRefWidth": 362.0
+      },
+      "isFlippedH": false,
+      "isFlippedV": false,
+      "isSlot": true,
+      "isTextLayer": false,
+      "zIndex": 2,
+      "slotId": "0AB81AC1-D2A4-4B6B-83D2-12673A183110",
+      "slotAspectW": 67.04,
+      "slotAspectH": 83.8,
+      "slotShape": "rectangle"
+    },
+    {
+      "id": "51179109-6FAF-4FF4-8D74-BE1030628083",
+      "transform": {
+        "x": -112.79,
+        "y": -49.77,
+        "scale": 0.30864,
+        "rotation": 0.0,
+        "canvasRefWidth": 362.0
+      },
+      "isFlippedH": false,
+      "isFlippedV": false,
+      "isSlot": true,
+      "isTextLayer": false,
+      "zIndex": 3,
+      "slotId": "51179109-6FAF-4FF4-8D74-BE1030628083",
+      "slotAspectW": 67.04,
+      "slotAspectH": 83.8,
+      "slotShape": "rectangle"
+    },
+    {
+      "id": "347259C3-52E4-45F9-BCE5-EC5A77534102",
+      "transform": {
+        "x": -41.4,
+        "y": -137.93,
+        "scale": 0.30864,
+        "rotation": 0.0,
+        "canvasRefWidth": 362.0
+      },
+      "isFlippedH": false,
+      "isFlippedV": false,
+      "isSlot": true,
+      "isTextLayer": false,
+      "zIndex": 4,
+      "slotId": "347259C3-52E4-45F9-BCE5-EC5A77534102",
+      "slotAspectW": 67.04,
+      "slotAspectH": 83.8,
+      "slotShape": "rectangle"
+    },
+    {
+      "id": "9D556862-D6B6-4744-AE77-6D7F778CD00C",
+      "transform": {
+        "x": -41.4,
+        "y": -49.77,
+        "scale": 0.30864,
+        "rotation": 0.0,
+        "canvasRefWidth": 362.0
+      },
+      "isFlippedH": false,
+      "isFlippedV": false,
+      "isSlot": true,
+      "isTextLayer": false,
+      "zIndex": 5,
+      "slotId": "9D556862-D6B6-4744-AE77-6D7F778CD00C",
+      "slotAspectW": 67.04,
+      "slotAspectH": 83.8,
+      "slotShape": "rectangle"
+    },
+    {
+      "id": "A8935965-2351-4A6F-9B89-DB7C380023CD",
+      "transform": {
+        "x": 82.12,
+        "y": -73.74,
+        "scale": 0.58642,
+        "rotation": 0.0524,
+        "canvasRefWidth": 362.0
+      },
+      "isFlippedH": false,
+      "isFlippedV": false,
+      "isSlot": true,
+      "isTextLayer": false,
+      "zIndex": 6,
+      "slotId": "A8935965-2351-4A6F-9B89-DB7C380023CD",
+      "slotAspectW": 127.37,
+      "slotAspectH": 157.54,
+      "slotShape": "rectangle",
+      "stampConfig": {
+        "frameStyle": "polaroid",
+        "borderWidth": 0.06,
+        "borderColor": "FFFFFF"
+      }
+    },
+    {
+      "id": "4A57E959-8D4C-468A-8148-70D85C6B1DF2",
+      "transform": {
+        "x": -74.41,
+        "y": 45.92,
+        "scale": 0.83333,
+        "rotation": -0.0349,
+        "canvasRefWidth": 362.0
+      },
+      "isFlippedH": false,
+      "isFlippedV": false,
+      "isSlot": false,
+      "isTextLayer": false,
+      "zIndex": 7,
+      "isLocked": true,
+      "bundledImageFileName": "stickers/StampKit/label_cream.png"
+    },
+    {
+      "id": "6C1514E6-D4F1-460E-A77C-848B3FA8202A",
+      "transform": {
+        "x": -74.41,
+        "y": 28.49,
+        "scale": 1.0,
+        "rotation": -0.0698,
+        "canvasRefWidth": 362.0
+      },
+      "isFlippedH": false,
+      "isFlippedV": false,
+      "isSlot": false,
+      "isTextLayer": true,
+      "zIndex": 8,
+      "text": "lately,",
+      "fontName": "Sacramento-Regular",
+      "fontSize": 43.57,
+      "textColor": "1A1A1A",
+      "textWidth": 201.1,
+      "textAlignment": 1,
+      "textBackgroundOpacity": 1.0
+    },
+    {
+      "id": "D38B6E65-28EA-4817-AAA6-886F62636362",
+      "transform": {
+        "x": -70.39,
+        "y": 64.69,
+        "scale": 1.0,
+        "rotation": 0.0,
+        "canvasRefWidth": 362.0
+      },
+      "isFlippedH": false,
+      "isFlippedV": false,
+      "isSlot": false,
+      "isTextLayer": true,
+      "zIndex": 9,
+      "text": "LITTLE THINGS I LOVED",
+      "fontName": "PlusJakartaSans-SemiBold",
+      "fontSize": 8.71,
+      "textColor": "1A1A1A",
+      "textWidth": 201.1,
+      "textAlignment": 1,
+      "textBackgroundOpacity": 1.0,
+      "letterSpacing": 4
+    },
+    {
+      "id": "7B0AB1E8-6215-498E-9AC4-DFEB4982E9F5",
+      "transform": {
+        "x": 6.7,
+        "y": 142.45,
+        "scale": 1.26543,
+        "rotation": -0.0262,
+        "canvasRefWidth": 362.0
+      },
+      "isFlippedH": false,
+      "isFlippedV": false,
+      "isSlot": true,
+      "isTextLayer": false,
+      "zIndex": 10,
+      "slotId": "7B0AB1E8-6215-498E-9AC4-DFEB4982E9F5",
+      "slotAspectW": 274.85,
+      "slotAspectH": 110.61,
+      "slotShape": "rectangle",
+      "stampConfig": {
+        "frameStyle": "simple",
+        "borderWidth": 0.035,
+        "borderColor": "FFFFFF"
+      }
+    }
+  ],
+  "rescalesToCanvas": true
+}
