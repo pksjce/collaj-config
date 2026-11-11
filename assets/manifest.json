@@ -1096,7 +1096,6 @@
           "torn_v1_17.png",
           "torn_v1_18.png",
           "torn_v1_25.png",
-          "torn_v1_27.png",
           "torn_v1_28.png",
           "torn_v1_29.png",
           "torn_v1_6.png",
@@ -1156,7 +1155,6 @@
           "torn_v1_17.png": "Aqua Torn Paper",
           "torn_v1_18.png": "Rainbow Torn Paper",
           "torn_v1_25.png": "Gold Glitter Strip",
-          "torn_v1_27.png": "Rose Gold Foil Scrap",
           "torn_v1_28.png": "Gold Foil Scrap",
           "torn_v1_29.png": "Thin Gold Glitter Strip",
           "torn_v1_6.png": "Kraft Torn Strip",
@@ -1316,18 +1314,15 @@
           "kawaii_12.png",
           "kawaii_13.png",
           "kawaii_15.png",
-          "kawaii_17.png",
           "kawaii_18.png",
           "kawaii_19.png",
           "kawaii_21.png",
           "kawaii_22.png",
           "kawaii_23.png",
           "kawaii_24.png",
-          "kawaii_25.png",
           "kawaii_28.png",
           "kawaii_29.png",
-          "kawaii_5.png",
-          "kawaii_8.png"
+          "kawaii_5.png"
         ]
       },
       {
@@ -2712,7 +2707,6 @@
         "subfolder": "stickers/ColorfulBeetles",
         "gridStyle": "square",
         "files": [
-          "colorfulbeetles_01.png",
           "colorfulbeetles_02.png",
           "colorfulbeetles_03.png",
           "colorfulbeetles_04.png",
@@ -2725,12 +2719,9 @@
           "colorfulbeetles_11.png",
           "colorfulbeetles_12.png",
           "colorfulbeetles_13.png",
-          "colorfulbeetles_14.png",
           "colorfulbeetles_15.png",
-          "colorfulbeetles_16.png",
           "colorfulbeetles_17.png",
           "colorfulbeetles_18.png",
-          "colorfulbeetles_19.png",
           "colorfulbeetles_20.png"
         ]
       },
