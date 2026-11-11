@@ -1,0 +1,912 @@
+{
+    "schemaVersion": 1,
+    "name": "Collecting Stamps",
+    "canvasSize": "portrait4x5",
+    "pageCount": 3,
+    "background": {
+        "solidColor": {
+            "hex": "3F6E9C"
+        }
+    },
+    "pageBackgrounds": [
+        {
+            "solidColor": {
+                "hex": "3F6E9C"
+            }
+        },
+        {
+            "solidColor": {
+                "hex": "3F6E9C"
+            }
+        },
+        {
+            "solidColor": {
+                "hex": "F1EADC"
+            }
+        }
+    ],
+    "layers": [
+        {
+            "id": "033F7CDC-AFB1-487E-B7A9-4EB4D0012F72",
+            "transform": {
+                "x": -362.0,
+                "y": 0.0,
+                "scale": 1.66667,
+                "rotation": 0.0,
+                "canvasRefWidth": 362.0
+            },
+            "isFlippedH": false,
+            "isFlippedV": false,
+            "isSlot": true,
+            "isTextLayer": false,
+            "zIndex": 0,
+            "slotId": "033F7CDC-AFB1-487E-B7A9-4EB4D0012F72",
+            "slotAspectW": 362.0,
+            "slotAspectH": 452.5,
+            "slotShape": "rectangle"
+        },
+        {
+            "id": "CEA5CAB2-04E2-4E5C-809A-20DAC2343A11",
+            "transform": {
+                "x": -362.0,
+                "y": -164.24,
+                "scale": 1.0,
+                "rotation": -0.0524,
+                "canvasRefWidth": 362.0
+            },
+            "isFlippedH": false,
+            "isFlippedV": false,
+            "isSlot": false,
+            "isTextLayer": true,
+            "zIndex": 1,
+            "text": "collecting",
+            "fontName": "Sacramento-Regular",
+            "fontSize": 30.84,
+            "textColor": "FFFFFF",
+            "textWidth": 234.6,
+            "textAlignment": 1,
+            "textBackgroundOpacity": 1.0,
+            "textEffect": {
+                "shadow": "softDrop",
+                "shadowColorHex": "1F3A5F",
+                "shadowOffsetX": 1,
+                "shadowOffsetY": 2,
+                "shadowBlur": 4
+            }
+        },
+        {
+            "id": "FE23DC8B-200F-4122-B523-2C3BD633FB49",
+            "transform": {
+                "x": -362.0,
+                "y": -125.69,
+                "scale": 1.0,
+                "rotation": -0.0524,
+                "canvasRefWidth": 362.0
+            },
+            "isFlippedH": false,
+            "isFlippedV": false,
+            "isSlot": false,
+            "isTextLayer": true,
+            "zIndex": 2,
+            "text": "stamps",
+            "fontName": "BricolageGrotesque-ExtraBold",
+            "fontSize": 56.31,
+            "textColor": "F7D54A",
+            "textWidth": 301.7,
+            "textAlignment": 1,
+            "textBackgroundOpacity": 1.0,
+            "textEffect": {
+                "shadow": "hard",
+                "shadowColorHex": "1F3A5F",
+                "shadowOffsetX": 3,
+                "shadowOffsetY": 3
+            }
+        },
+        {
+            "id": "2CF69CB3-D856-417F-A6BA-BEBB48B6C1F3",
+            "transform": {
+                "x": -414.96,
+                "y": -20.11,
+                "scale": 0.44444,
+                "rotation": -0.0524,
+                "canvasRefWidth": 362.0
+            },
+            "isFlippedH": false,
+            "isFlippedV": false,
+            "isSlot": false,
+            "isTextLayer": false,
+            "zIndex": 3,
+            "isLocked": true,
+            "bundledImageFileName": "stickers/StampKit/stamp_white.png"
+        },
+        {
+            "id": "57B3E601-E4F8-4931-BAEF-95882FDC41C1",
+            "transform": {
+                "x": -414.96,
+                "y": -20.11,
+                "scale": 0.37037,
+                "rotation": -0.0524,
+                "canvasRefWidth": 362.0
+            },
+            "isFlippedH": false,
+            "isFlippedV": false,
+            "isSlot": true,
+            "isTextLayer": false,
+            "zIndex": 4,
+            "slotId": "57B3E601-E4F8-4931-BAEF-95882FDC41C1",
+            "slotAspectW": 80.44,
+            "slotAspectH": 100.56,
+            "slotShape": "rectangle"
+        },
+        {
+            "id": "CCC29956-1FDB-4A5E-ADA2-72830B98AFD4",
+            "transform": {
+                "x": -308.37,
+                "y": -23.46,
+                "scale": 0.44444,
+                "rotation": 0.0436,
+                "canvasRefWidth": 362.0
+            },
+            "isFlippedH": false,
+            "isFlippedV": false,
+            "isSlot": false,
+            "isTextLayer": false,
+            "zIndex": 5,
+            "isLocked": true,
+            "bundledImageFileName": "stickers/StampKit/stamp_white.png"
+        },
+        {
+            "id": "229BDC0B-E1A1-40D0-AA4C-82D8432E1351",
+            "transform": {
+                "x": -308.37,
+                "y": -23.46,
+                "scale": 0.37037,
+                "rotation": 0.0436,
+                "canvasRefWidth": 362.0
+            },
+            "isFlippedH": false,
+            "isFlippedV": false,
+            "isSlot": true,
+            "isTextLayer": false,
+            "zIndex": 6,
+            "slotId": "229BDC0B-E1A1-40D0-AA4C-82D8432E1351",
+            "slotAspectW": 80.44,
+            "slotAspectH": 100.56,
+            "slotShape": "rectangle"
+        },
+        {
+            "id": "B6C49347-A0A8-43BA-9D54-8D383DA5B93A",
+            "transform": {
+                "x": -412.95,
+                "y": 108.94,
+                "scale": 0.44444,
+                "rotation": 0.0349,
+                "canvasRefWidth": 362.0
+            },
+            "isFlippedH": false,
+            "isFlippedV": false,
+            "isSlot": false,
+            "isTextLayer": false,
+            "zIndex": 7,
+            "isLocked": true,
+            "bundledImageFileName": "stickers/StampKit/stamp_white.png"
+        },
+        {
+            "id": "02F2A54F-4386-4C5C-9B14-968BCAFAC51E",
+            "transform": {
+                "x": -412.95,
+                "y": 108.94,
+                "scale": 0.37037,
+                "rotation": 0.0349,
+                "canvasRefWidth": 362.0
+            },
+            "isFlippedH": false,
+            "isFlippedV": false,
+            "isSlot": true,
+            "isTextLayer": false,
+            "zIndex": 8,
+            "slotId": "02F2A54F-4386-4C5C-9B14-968BCAFAC51E",
+            "slotAspectW": 80.44,
+            "slotAspectH": 100.56,
+            "slotShape": "rectangle"
+        },
+        {
+            "id": "A4737638-67E1-43C8-8BEF-BD6F0C6A094A",
+            "transform": {
+                "x": -307.7,
+                "y": 105.58,
+                "scale": 0.44444,
+                "rotation": -0.0436,
+                "canvasRefWidth": 362.0
+            },
+            "isFlippedH": false,
+            "isFlippedV": false,
+            "isSlot": false,
+            "isTextLayer": false,
+            "zIndex": 9,
+            "isLocked": true,
+            "bundledImageFileName": "stickers/StampKit/stamp_white.png"
+        },
+        {
+            "id": "F7FAEF6E-C411-469B-9F2B-504A3759C8D2",
+            "transform": {
+                "x": -307.7,
+                "y": 105.58,
+                "scale": 0.37037,
+                "rotation": -0.0436,
+                "canvasRefWidth": 362.0
+            },
+            "isFlippedH": false,
+            "isFlippedV": false,
+            "isSlot": true,
+            "isTextLayer": false,
+            "zIndex": 10,
+            "slotId": "F7FAEF6E-C411-469B-9F2B-504A3759C8D2",
+            "slotAspectW": 80.44,
+            "slotAspectH": 100.56,
+            "slotShape": "rectangle"
+        },
+        {
+            "id": "292268A0-4A28-4BDF-96E5-DEDDB573709E",
+            "transform": {
+                "x": -362.0,
+                "y": 187.7,
+                "scale": 1.0,
+                "rotation": 0.0,
+                "canvasRefWidth": 362.0
+            },
+            "isFlippedH": false,
+            "isFlippedV": false,
+            "isSlot": false,
+            "isTextLayer": true,
+            "zIndex": 11,
+            "text": "SUMMER EDITION",
+            "fontName": "PlusJakartaSans-SemiBold",
+            "fontSize": 10.06,
+            "textColor": "FFFFFF",
+            "textWidth": 201.1,
+            "textAlignment": 1,
+            "textBackgroundOpacity": 1.0,
+            "letterSpacing": 6
+        },
+        {
+            "id": "81F1AE7A-25AE-49BE-B3AF-0696064DBBF4",
+            "transform": {
+                "x": -181.0,
+                "y": 172.62,
+                "scale": 0.3858,
+                "rotation": 0.1571,
+                "canvasRefWidth": 362.0
+            },
+            "isFlippedH": false,
+            "isFlippedV": false,
+            "isSlot": false,
+            "isTextLayer": false,
+            "zIndex": 12,
+            "isLocked": true,
+            "bundledImageFileName": "stickers/WorldStamps/worldstamps_23.png"
+        },
+        {
+            "id": "82B96094-FCA7-4CD8-A18F-AD0615B9C0E7",
+            "transform": {
+                "x": 0.0,
+                "y": -142.45,
+                "scale": 1.0,
+                "rotation": -0.0349,
+                "canvasRefWidth": 362.0
+            },
+            "isFlippedH": false,
+            "isFlippedV": false,
+            "isSlot": false,
+            "isTextLayer": true,
+            "zIndex": 13,
+            "text": "postcards",
+            "fontName": "Sacramento-Regular",
+            "fontSize": 40.22,
+            "textColor": "FFFFFF",
+            "textWidth": 268.1,
+            "textAlignment": 1,
+            "textBackgroundOpacity": 1.0
+        },
+        {
+            "id": "F927E905-E9E1-40AD-94E9-BE0686661815",
+            "transform": {
+                "x": 0.0,
+                "y": -102.23,
+                "scale": 1.0,
+                "rotation": 0.0,
+                "canvasRefWidth": 362.0
+            },
+            "isFlippedH": false,
+            "isFlippedV": false,
+            "isSlot": false,
+            "isTextLayer": true,
+            "zIndex": 14,
+            "text": "FROM SOMEWHERE SUNNY",
+            "fontName": "PlusJakartaSans-SemiBold",
+            "fontSize": 9.39,
+            "textColor": "FFFFFF",
+            "textWidth": 234.6,
+            "textAlignment": 1,
+            "textBackgroundOpacity": 1.0,
+            "letterSpacing": 5
+        },
+        {
+            "id": "A16F2740-21DC-482B-8EE9-86086FD67C07",
+            "transform": {
+                "x": -154.19,
+                "y": 5.03,
+                "scale": 1.0,
+                "rotation": 0.0,
+                "canvasRefWidth": 362.0
+            },
+            "isFlippedH": false,
+            "isFlippedV": false,
+            "isSlot": false,
+            "isTextLayer": true,
+            "zIndex": 15,
+            "text": "(",
+            "fontName": "PlusJakartaSans-Regular",
+            "fontSize": 70.39,
+            "textColor": "FFFFFF",
+            "textWidth": 40.2,
+            "textAlignment": 1,
+            "textBackgroundOpacity": 1.0
+        },
+        {
+            "id": "0B47585B-9937-459F-A528-A082E823F7E8",
+            "transform": {
+                "x": 154.19,
+                "y": 5.03,
+                "scale": 1.0,
+                "rotation": 0.0,
+                "canvasRefWidth": 362.0
+            },
+            "isFlippedH": false,
+            "isFlippedV": false,
+            "isSlot": false,
+            "isTextLayer": true,
+            "zIndex": 16,
+            "text": ")",
+            "fontName": "PlusJakartaSans-Regular",
+            "fontSize": 70.39,
+            "textColor": "FFFFFF",
+            "textWidth": 40.2,
+            "textAlignment": 1,
+            "textBackgroundOpacity": 1.0
+        },
+        {
+            "id": "1506197C-5ADE-49D4-B3FD-7483ECDB190E",
+            "transform": {
+                "x": -90.5,
+                "y": 8.38,
+                "scale": 0.37963,
+                "rotation": -0.0349,
+                "canvasRefWidth": 362.0
+            },
+            "isFlippedH": false,
+            "isFlippedV": false,
+            "isSlot": false,
+            "isTextLayer": false,
+            "zIndex": 17,
+            "isLocked": true,
+            "bundledImageFileName": "stickers/StampKit/stamp_white.png"
+        },
+        {
+            "id": "29090DBE-4BA9-4D2E-8F66-840FCD43B348",
+            "transform": {
+                "x": -90.5,
+                "y": 8.38,
+                "scale": 0.31636,
+                "rotation": -0.0349,
+                "canvasRefWidth": 362.0
+            },
+            "isFlippedH": false,
+            "isFlippedV": false,
+            "isSlot": true,
+            "isTextLayer": false,
+            "zIndex": 18,
+            "slotId": "29090DBE-4BA9-4D2E-8F66-840FCD43B348",
+            "slotAspectW": 68.71,
+            "slotAspectH": 85.89,
+            "slotShape": "rectangle"
+        },
+        {
+            "id": "41002CD5-39DA-4869-A777-F8C076392480",
+            "transform": {
+                "x": 0.0,
+                "y": 8.38,
+                "scale": 0.37963,
+                "rotation": 0.0262,
+                "canvasRefWidth": 362.0
+            },
+            "isFlippedH": false,
+            "isFlippedV": false,
+            "isSlot": false,
+            "isTextLayer": false,
+            "zIndex": 19,
+            "isLocked": true,
+            "bundledImageFileName": "stickers/StampKit/stamp_white.png"
+        },
+        {
+            "id": "8E640F99-D662-42F9-8FD2-9EBB1EEC7057",
+            "transform": {
+                "x": 0.0,
+                "y": 8.38,
+                "scale": 0.31636,
+                "rotation": 0.0262,
+                "canvasRefWidth": 362.0
+            },
+            "isFlippedH": false,
+            "isFlippedV": false,
+            "isSlot": true,
+            "isTextLayer": false,
+            "zIndex": 20,
+            "slotId": "8E640F99-D662-42F9-8FD2-9EBB1EEC7057",
+            "slotAspectW": 68.71,
+            "slotAspectH": 85.89,
+            "slotShape": "rectangle"
+        },
+        {
+            "id": "2D03D94B-F0FA-4275-8B8D-C568925B881A",
+            "transform": {
+                "x": 90.5,
+                "y": 8.38,
+                "scale": 0.37963,
+                "rotation": -0.0262,
+                "canvasRefWidth": 362.0
+            },
+            "isFlippedH": false,
+            "isFlippedV": false,
+            "isSlot": false,
+            "isTextLayer": false,
+            "zIndex": 21,
+            "isLocked": true,
+            "bundledImageFileName": "stickers/StampKit/stamp_white.png"
+        },
+        {
+            "id": "CE4DD5B7-74F7-4B79-8CED-EFBE5849AD28",
+            "transform": {
+                "x": 90.5,
+                "y": 8.38,
+                "scale": 0.31636,
+                "rotation": -0.0262,
+                "canvasRefWidth": 362.0
+            },
+            "isFlippedH": false,
+            "isFlippedV": false,
+            "isSlot": true,
+            "isTextLayer": false,
+            "zIndex": 22,
+            "slotId": "CE4DD5B7-74F7-4B79-8CED-EFBE5849AD28",
+            "slotAspectW": 68.71,
+            "slotAspectH": 85.89,
+            "slotShape": "rectangle"
+        },
+        {
+            "id": "21944709-E3A2-4CD4-9F75-9BAEB8FF3544",
+            "transform": {
+                "x": 0.0,
+                "y": 103.91,
+                "scale": 1.0,
+                "rotation": -0.0349,
+                "canvasRefWidth": 362.0
+            },
+            "isFlippedH": false,
+            "isFlippedV": false,
+            "isSlot": false,
+            "isTextLayer": true,
+            "zIndex": 23,
+            "text": "wish you were here",
+            "fontName": "Sacramento-Regular",
+            "fontSize": 25.47,
+            "textColor": "FFFFFF",
+            "textWidth": 268.1,
+            "textAlignment": 1,
+            "textBackgroundOpacity": 1.0
+        },
+        {
+            "id": "36ABDD3A-74BA-480E-B690-C0D05A7247D1",
+            "transform": {
+                "x": -50.28,
+                "y": 170.94,
+                "scale": 0.30864,
+                "rotation": -0.1222,
+                "canvasRefWidth": 362.0
+            },
+            "isFlippedH": false,
+            "isFlippedV": false,
+            "isSlot": false,
+            "isTextLayer": false,
+            "zIndex": 24,
+            "isLocked": true,
+            "bundledImageFileName": "stickers/WorldStamps/worldstamps_13.png"
+        },
+        {
+            "id": "BFC2079D-F42B-4DD3-865B-F6370452F06F",
+            "transform": {
+                "x": 51.95,
+                "y": 169.27,
+                "scale": 0.32407,
+                "rotation": 0.1047,
+                "canvasRefWidth": 362.0
+            },
+            "isFlippedH": false,
+            "isFlippedV": false,
+            "isSlot": false,
+            "isTextLayer": false,
+            "zIndex": 25,
+            "isLocked": true,
+            "bundledImageFileName": "stickers/WorldStamps/worldstamps_19.png"
+        },
+        {
+            "id": "E963FCB7-3931-4C2E-B707-3E72CB1468C5",
+            "transform": {
+                "x": -124.02,
+                "y": -115.64,
+                "scale": 0.07099,
+                "rotation": 0.0,
+                "canvasRefWidth": 362.0
+            },
+            "isFlippedH": false,
+            "isFlippedV": false,
+            "isSlot": false,
+            "isTextLayer": false,
+            "zIndex": 26,
+            "isLocked": true,
+            "bundledImageFileName": "stickers/StampKit/sparkle.png"
+        },
+        {
+            "id": "C505EE9B-65C8-423A-9C8C-644B7D0837FC",
+            "transform": {
+                "x": 122.34,
+                "y": -142.45,
+                "scale": 0.05247,
+                "rotation": 0.0,
+                "canvasRefWidth": 362.0
+            },
+            "isFlippedH": false,
+            "isFlippedV": false,
+            "isSlot": false,
+            "isTextLayer": false,
+            "zIndex": 27,
+            "isLocked": true,
+            "bundledImageFileName": "stickers/StampKit/sparkle.png"
+        },
+        {
+            "id": "0B206F14-1EB7-43DA-AF2F-D0C675D2D2DA",
+            "transform": {
+                "x": -130.72,
+                "y": 122.34,
+                "scale": 0.0463,
+                "rotation": 0.0,
+                "canvasRefWidth": 362.0
+            },
+            "isFlippedH": false,
+            "isFlippedV": false,
+            "isSlot": false,
+            "isTextLayer": false,
+            "zIndex": 28,
+            "isLocked": true,
+            "bundledImageFileName": "stickers/StampKit/sparkle.png"
+        },
+        {
+            "id": "0724AB56-F13D-49F5-998E-C628302A9F75",
+            "transform": {
+                "x": 130.72,
+                "y": 112.29,
+                "scale": 0.0679,
+                "rotation": 0.0,
+                "canvasRefWidth": 362.0
+            },
+            "isFlippedH": false,
+            "isFlippedV": false,
+            "isSlot": false,
+            "isTextLayer": false,
+            "zIndex": 29,
+            "isLocked": true,
+            "bundledImageFileName": "stickers/StampKit/sparkle.png"
+        },
+        {
+            "id": "A2C76CAB-6244-4EE5-9848-BAADB0E48FDB",
+            "transform": {
+                "x": 181.0,
+                "y": -125.69,
+                "scale": 0.33951,
+                "rotation": -0.1745,
+                "canvasRefWidth": 362.0
+            },
+            "isFlippedH": false,
+            "isFlippedV": false,
+            "isSlot": false,
+            "isTextLayer": false,
+            "zIndex": 30,
+            "isLocked": true,
+            "bundledImageFileName": "stickers/WorldStamps/worldstamps_03.png"
+        },
+        {
+            "id": "B8BD4969-1794-45FD-A162-38E5DC13EBA6",
+            "transform": {
+                "x": 268.15,
+                "y": -98.88,
+                "scale": 0.41667,
+                "rotation": -0.0524,
+                "canvasRefWidth": 362.0
+            },
+            "isFlippedH": false,
+            "isFlippedV": false,
+            "isSlot": false,
+            "isTextLayer": false,
+            "zIndex": 31,
+            "isLocked": true,
+            "bundledImageFileName": "stickers/StampKit/stamp_white.png"
+        },
+        {
+            "id": "D2E5038A-C67F-41B4-8B56-BAC20230312A",
+            "transform": {
+                "x": 268.15,
+                "y": -98.88,
+                "scale": 0.34722,
+                "rotation": -0.0524,
+                "canvasRefWidth": 362.0
+            },
+            "isFlippedH": false,
+            "isFlippedV": false,
+            "isSlot": true,
+            "isTextLayer": false,
+            "zIndex": 32,
+            "slotId": "D2E5038A-C67F-41B4-8B56-BAC20230312A",
+            "slotAspectW": 75.42,
+            "slotAspectH": 94.27,
+            "slotShape": "rectangle"
+        },
+        {
+            "id": "19C08332-D095-4397-B2CC-8176FB0D50B2",
+            "transform": {
+                "x": 367.03,
+                "y": -110.61,
+                "scale": 0.41667,
+                "rotation": 0.0349,
+                "canvasRefWidth": 362.0
+            },
+            "isFlippedH": false,
+            "isFlippedV": false,
+            "isSlot": false,
+            "isTextLayer": false,
+            "zIndex": 33,
+            "isLocked": true,
+            "bundledImageFileName": "stickers/StampKit/stamp_white.png"
+        },
+        {
+            "id": "B152B06B-B80C-4560-8424-EB07D7B1E4AD",
+            "transform": {
+                "x": 367.03,
+                "y": -110.61,
+                "scale": 0.34722,
+                "rotation": 0.0349,
+                "canvasRefWidth": 362.0
+            },
+            "isFlippedH": false,
+            "isFlippedV": false,
+            "isSlot": true,
+            "isTextLayer": false,
+            "zIndex": 34,
+            "slotId": "B152B06B-B80C-4560-8424-EB07D7B1E4AD",
+            "slotAspectW": 75.42,
+            "slotAspectH": 94.27,
+            "slotShape": "rectangle"
+        },
+        {
+            "id": "ABD6E218-7A20-4F7D-B28C-39E27336DCB2",
+            "transform": {
+                "x": 465.91,
+                "y": -93.85,
+                "scale": 0.41667,
+                "rotation": -0.0349,
+                "canvasRefWidth": 362.0
+            },
+            "isFlippedH": false,
+            "isFlippedV": false,
+            "isSlot": false,
+            "isTextLayer": false,
+            "zIndex": 35,
+            "isLocked": true,
+            "bundledImageFileName": "stickers/StampKit/stamp_white.png"
+        },
+        {
+            "id": "74379885-770C-4D1C-BC18-299234ECBF9C",
+            "transform": {
+                "x": 465.91,
+                "y": -93.85,
+                "scale": 0.34722,
+                "rotation": -0.0349,
+                "canvasRefWidth": 362.0
+            },
+            "isFlippedH": false,
+            "isFlippedV": false,
+            "isSlot": true,
+            "isTextLayer": false,
+            "zIndex": 36,
+            "slotId": "74379885-770C-4D1C-BC18-299234ECBF9C",
+            "slotAspectW": 75.42,
+            "slotAspectH": 94.27,
+            "slotShape": "rectangle"
+        },
+        {
+            "id": "BAB212CE-12FA-41E6-9799-AEDFD005A81F",
+            "transform": {
+                "x": 264.8,
+                "y": 103.91,
+                "scale": 0.41667,
+                "rotation": 0.0436,
+                "canvasRefWidth": 362.0
+            },
+            "isFlippedH": false,
+            "isFlippedV": false,
+            "isSlot": false,
+            "isTextLayer": false,
+            "zIndex": 37,
+            "isLocked": true,
+            "bundledImageFileName": "stickers/StampKit/stamp_white.png"
+        },
+        {
+            "id": "CCB23C7B-77A0-45F6-B24E-EF9BDA8841DD",
+            "transform": {
+                "x": 264.8,
+                "y": 103.91,
+                "scale": 0.34722,
+                "rotation": 0.0436,
+                "canvasRefWidth": 362.0
+            },
+            "isFlippedH": false,
+            "isFlippedV": false,
+            "isSlot": true,
+            "isTextLayer": false,
+            "zIndex": 38,
+            "slotId": "CCB23C7B-77A0-45F6-B24E-EF9BDA8841DD",
+            "slotAspectW": 75.42,
+            "slotAspectH": 94.27,
+            "slotShape": "rectangle"
+        },
+        {
+            "id": "EE5A79F9-8CA8-42E0-853D-30420EBAC951",
+            "transform": {
+                "x": 363.68,
+                "y": 112.29,
+                "scale": 0.41667,
+                "rotation": -0.0524,
+                "canvasRefWidth": 362.0
+            },
+            "isFlippedH": false,
+            "isFlippedV": false,
+            "isSlot": false,
+            "isTextLayer": false,
+            "zIndex": 39,
+            "isLocked": true,
+            "bundledImageFileName": "stickers/StampKit/stamp_white.png"
+        },
+        {
+            "id": "561BE71E-3514-4918-88AF-996FF69D8167",
+            "transform": {
+                "x": 363.68,
+                "y": 112.29,
+                "scale": 0.34722,
+                "rotation": -0.0524,
+                "canvasRefWidth": 362.0
+            },
+            "isFlippedH": false,
+            "isFlippedV": false,
+            "isSlot": true,
+            "isTextLayer": false,
+            "zIndex": 40,
+            "slotId": "561BE71E-3514-4918-88AF-996FF69D8167",
+            "slotAspectW": 75.42,
+            "slotAspectH": 94.27,
+            "slotShape": "rectangle"
+        },
+        {
+            "id": "D1AFA480-656D-46AD-8317-ACAE8516D6C9",
+            "transform": {
+                "x": 464.23,
+                "y": 98.88,
+                "scale": 0.41667,
+                "rotation": 0.0524,
+                "canvasRefWidth": 362.0
+            },
+            "isFlippedH": false,
+            "isFlippedV": false,
+            "isSlot": false,
+            "isTextLayer": false,
+            "zIndex": 41,
+            "isLocked": true,
+            "bundledImageFileName": "stickers/StampKit/stamp_white.png"
+        },
+        {
+            "id": "CBC4A49A-F75F-4F63-9EE5-457016668C74",
+            "transform": {
+                "x": 464.23,
+                "y": 98.88,
+                "scale": 0.34722,
+                "rotation": 0.0524,
+                "canvasRefWidth": 362.0
+            },
+            "isFlippedH": false,
+            "isFlippedV": false,
+            "isSlot": true,
+            "isTextLayer": false,
+            "zIndex": 42,
+            "slotId": "CBC4A49A-F75F-4F63-9EE5-457016668C74",
+            "slotAspectW": 75.42,
+            "slotAspectH": 94.27,
+            "slotShape": "rectangle"
+        },
+        {
+            "id": "E073BEB5-E89F-4685-9011-C9BACD400B0C",
+            "transform": {
+                "x": 328.48,
+                "y": -8.38,
+                "scale": 1.0,
+                "rotation": -0.0873,
+                "canvasRefWidth": 362.0
+            },
+            "isFlippedH": false,
+            "isFlippedV": false,
+            "isSlot": false,
+            "isTextLayer": true,
+            "zIndex": 43,
+            "text": "Collecting",
+            "fontName": "Sacramento-Regular",
+            "fontSize": 36.87,
+            "textColor": "2F4A36",
+            "textWidth": 201.1,
+            "textAlignment": 1,
+            "textBackgroundOpacity": 1.0
+        },
+        {
+            "id": "01C2BD08-D71C-482F-AB3B-FF845E5C43DF",
+            "transform": {
+                "x": 382.11,
+                "y": 15.08,
+                "scale": 1.0,
+                "rotation": -0.0349,
+                "canvasRefWidth": 362.0
+            },
+            "isFlippedH": false,
+            "isFlippedV": false,
+            "isSlot": false,
+            "isTextLayer": true,
+            "zIndex": 44,
+            "text": "stamps",
+            "fontName": "BricolageGrotesque-ExtraBold",
+            "fontSize": 40.22,
+            "textColor": "2F5D3A",
+            "textWidth": 234.6,
+            "textAlignment": 1,
+            "textBackgroundOpacity": 1.0
+        },
+        {
+            "id": "521B63BA-ABC2-4745-AACE-3B5611964D5E",
+            "transform": {
+                "x": 362.0,
+                "y": 196.08,
+                "scale": 1.0,
+                "rotation": 0.0,
+                "canvasRefWidth": 362.0
+            },
+            "isFlippedH": false,
+            "isFlippedV": false,
+            "isSlot": false,
+            "isTextLayer": true,
+            "zIndex": 45,
+            "text": "CIRCA 2026",
+            "fontName": "PlusJakartaSans-SemiBold",
+            "fontSize": 8.71,
+            "textColor": "2F4A36",
+            "textWidth": 167.6,
+            "textAlignment": 1,
+            "textBackgroundOpacity": 1.0,
+            "letterSpacing": 5
+        }
+    ],
+    "rescalesToCanvas": true
+}
