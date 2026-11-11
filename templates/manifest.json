@@ -1,10 +1,19 @@
 {
-  "version": 29,
+  "version": 30,
   "freeTier": {
     "templates": {}
   },
   "baseURL": "https://raw.githubusercontent.com/pksjce/collaj-config/main/templates/",
   "templates": [
+    {
+      "id": "collecting-stamps",
+      "name": "Collecting Stamps",
+      "recipeFile": "collecting-stamps/recipe.json",
+      "thumbnailFile": "collecting-stamps/thumbnail.png",
+      "pageCount": 3,
+      "category": "Travel",
+      "tileFile": "collecting-stamps/tile.jpg"
+    },
     {
       "id": "creamsoda-diary",
       "name": "Cream Soda Diary",
