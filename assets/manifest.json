@@ -1,5 +1,5 @@
 {
-  "version": 36,
+  "version": 37,
   "freeTier": {
     "stickers": {}
   },
@@ -4236,6 +4236,62 @@
         "file": "textures/gingham_butter.png",
         "previewColor": "#F5E2B0",
         "sha256": "0db0efa19cf1890f4a2b7df4ce72ab2c400a7372e12040852e172fc8dcc47e33"
+      },
+      {
+        "id": "pattern_heart_check_sage",
+        "name": "Sage Heart Check",
+        "file": "textures/pattern_heart_check_sage.png",
+        "previewColor": "#A9A78E",
+        "sha256": "0a751a45f1abe219ea2412360b1df8b6c59c6454d3d7d93487eb50c917cef1d5"
+      },
+      {
+        "id": "pattern_heart_check_pink",
+        "name": "Pink Heart Check",
+        "file": "textures/pattern_heart_check_pink.png",
+        "previewColor": "#EDB7BD",
+        "sha256": "09c864a347855d8771e4c4c6218a2b408ea123d195f95e254b3421bd80d5b4e3"
+      },
+      {
+        "id": "pattern_heart_check_cherry",
+        "name": "Cherry Heart Check",
+        "file": "textures/pattern_heart_check_cherry.png",
+        "previewColor": "#D78682",
+        "sha256": "e9c173d26819e5484be4887c0048ef732731085e716489eff84d34efac684bd2"
+      },
+      {
+        "id": "pattern_heart_check_lilac",
+        "name": "Lilac Heart Check",
+        "file": "textures/pattern_heart_check_lilac.png",
+        "previewColor": "#CFB9D2",
+        "sha256": "b756cc7374b5b76cec39a235650a4eae5318351df2531e70e970630fc3fe924e"
+      },
+      {
+        "id": "pattern_star_check_blue",
+        "name": "Blue Star Check",
+        "file": "textures/pattern_star_check_blue.png",
+        "previewColor": "#9BA3AE",
+        "sha256": "7f5fdd2a42cfb95a3e3805aa2266ee9236635020c7de1063e6219d35f456b5df"
+      },
+      {
+        "id": "pattern_daisy_check_butter",
+        "name": "Butter Daisy Check",
+        "file": "textures/pattern_daisy_check_butter.png",
+        "previewColor": "#F1D290",
+        "sha256": "9d209efadfd83cdecaebb823eed0b7fd6ef322bcadf87fdbad67fbf05bb77d0b"
+      },
+      {
+        "id": "pattern_folk_floral_stones_blue",
+        "name": "Blue Folk Flowers",
+        "file": "textures/pattern_folk_floral_stones_blue.png",
+        "previewColor": "#A4AFC4",
+        "sha256": "431cfd1d2068d12340505e13e452b290bc5f87f6477d595c6d1f6dcf81777354"
+      },
+      {
+        "id": "gingham_kraft_hearts",
+        "name": "Kraft Heart Gingham",
+        "file": "textures/gingham_kraft_hearts.png",
+        "previewColor": "#D4BD9E",
+        "sha256": "c892c97fe35ceeb2e6aae34a1b5591475e891b09eff6faea2fbd3875947bc867"
       }
     ],
     "stickerTextures": [
