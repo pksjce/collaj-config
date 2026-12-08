@@ -1,5 +1,5 @@
 {
-  "version": 37,
+  "version": 38,
   "freeTier": {
     "stickers": {}
   },
@@ -3769,6 +3769,48 @@
           "receipt_f.png": "Paper Receipt",
           "notepad_f.png": "Ring Binder Page",
           "polaroid_clean.png": "White Instant Photo Frame"
+        }
+      },
+      {
+        "id": "cityBadges",
+        "name": "City Badges",
+        "subfolder": "stickers/CityBadges",
+        "gridStyle": "square",
+        "files": [
+          "city_amsterdam.png",
+          "city_bali.png",
+          "city_cairo.png",
+          "city_delhi.png",
+          "city_istanbul.png",
+          "city_jaipur.png",
+          "city_lisbon.png",
+          "city_london.png",
+          "city_mumbai.png",
+          "city_new_york.png",
+          "city_paris.png",
+          "city_rio.png",
+          "city_rome.png",
+          "city_seoul.png",
+          "city_sydney.png",
+          "city_tokyo.png"
+        ],
+        "names": {
+          "city_amsterdam.png": "Amsterdam Sticker",
+          "city_bali.png": "Bali Sticker",
+          "city_cairo.png": "Cairo Sticker",
+          "city_delhi.png": "Delhi Sticker",
+          "city_istanbul.png": "Istanbul Sticker",
+          "city_jaipur.png": "Jaipur Sticker",
+          "city_lisbon.png": "Lisbon Sticker",
+          "city_london.png": "London Sticker",
+          "city_mumbai.png": "Mumbai Sticker",
+          "city_new_york.png": "New York Sticker",
+          "city_paris.png": "Paris Sticker",
+          "city_rio.png": "Rio Sticker",
+          "city_rome.png": "Rome Sticker",
+          "city_seoul.png": "Seoul Sticker",
+          "city_sydney.png": "Sydney Sticker",
+          "city_tokyo.png": "Tokyo Sticker"
         }
       }
     ]
