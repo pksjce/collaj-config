@@ -1,0 +1,498 @@
+{
+  "schemaVersion": 1,
+  "name": "Best of This Year",
+  "canvasSize": "story9x16",
+  "pageCount": 1,
+  "background": {
+    "solidColor": {
+      "hex": "FDF3C4"
+    }
+  },
+  "pageBackgrounds": [
+    {
+      "solidColor": {
+        "hex": "FDF3C4"
+      }
+    }
+  ],
+  "layers": [
+    {
+      "id": "D3A528FF-BD3D-5130-8FEF-7B118DBDA2EB",
+      "transform": {
+        "x": 0.0,
+        "y": 0.0,
+        "scale": 1.66667,
+        "rotation": 0.0,
+        "canvasRefWidth": 362.0
+      },
+      "isFlippedH": false,
+      "isFlippedV": false,
+      "isSlot": false,
+      "isTextLayer": false,
+      "zIndex": 0,
+      "isLocked": true,
+      "embeddedImageData": "iVBORw0KGgoAAAANSUhEUgAABDgAAAeAAQMAAAARr3VJAAAABlBMVEXz3pfz3pfmYemiAAAAAnRSTlMA/1uRIrUAAARXSURBVHja7duhDcQwFAXBjetK/205wCgoIJJlMJ8dG+UZ3ta6u9dt/zk64zg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4zrhr+h4c3+f/DhwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHOn3OdLvex8cHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHOn3OdLv24WDg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODI/2+XdLvp9/n4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4Ei/b5f0++n3OTg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg40u9zpN/3Pjg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg40u9zpN+3CwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwdH+n27pN9Pv8/BwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBkX7fLun30+9zcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHCk3+dIv+99cHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHCk3+dIv28XDg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODo70+3ZJv6/f5+Dg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4OBIv2+X9Pvp9zk4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ONLvc6Tf9z44ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ONLvc6TftwsHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHR/p9u6TfT7/PwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwfHvHiHuQpvz0rWwAAAAAElFTkSuQmCC"
+    },
+    {
+      "id": "98FB6208-556A-5561-B3DF-5635362862E9",
+      "transform": {
+        "x": -110.808,
+        "y": -191.056,
+        "scale": 0.33639,
+        "rotation": -0.03491,
+        "canvasRefWidth": 362.0
+      },
+      "isFlippedH": false,
+      "isFlippedV": false,
+      "isSlot": false,
+      "isTextLayer": false,
+      "zIndex": 1,
+      "isLocked": true,
+      "bundledImageFileName": "stickers/LetterCutouts/letter_v3_30.png"
+    },
+    {
+      "id": "4A543009-E62D-5A6A-A80C-E11D4D8C446D",
+      "transform": {
+        "x": -36.214,
+        "y": -191.056,
+        "scale": 0.3011,
+        "rotation": 0.02618,
+        "canvasRefWidth": 362.0
+      },
+      "isFlippedH": false,
+      "isFlippedV": false,
+      "isSlot": false,
+      "isTextLayer": false,
+      "zIndex": 2,
+      "isLocked": true,
+      "bundledImageFileName": "stickers/LetterCutouts/letter_v2_10.png"
+    },
+    {
+      "id": "CEB835C5-626E-52C6-A0D6-864EDFD42936",
+      "transform": {
+        "x": 125.207,
+        "y": -191.056,
+        "scale": 0.2038,
+        "rotation": -0.02618,
+        "canvasRefWidth": 362.0
+      },
+      "isFlippedH": false,
+      "isFlippedV": false,
+      "isSlot": false,
+      "isTextLayer": false,
+      "zIndex": 3,
+      "isLocked": true,
+      "bundledImageFileName": "stickers/LetterCutouts/letter_v1_5.png"
+    },
+    {
+      "id": "8885454D-4607-5E1E-95F1-7EA10DDE3E24",
+      "transform": {
+        "x": -138.548,
+        "y": -95.528,
+        "scale": 0.22423,
+        "rotation": 0.03491,
+        "canvasRefWidth": 362.0
+      },
+      "isFlippedH": false,
+      "isFlippedV": false,
+      "isSlot": false,
+      "isTextLayer": false,
+      "zIndex": 4,
+      "isLocked": true,
+      "bundledImageFileName": "stickers/LetterCutouts/letter_v3_1.png"
+    },
+    {
+      "id": "53E108C4-2B83-584E-9B2D-540B512C717C",
+      "transform": {
+        "x": -21.441,
+        "y": -95.528,
+        "scale": 0.15003,
+        "rotation": -0.02618,
+        "canvasRefWidth": 362.0
+      },
+      "isFlippedH": false,
+      "isFlippedV": false,
+      "isSlot": false,
+      "isTextLayer": false,
+      "zIndex": 5,
+      "isLocked": true,
+      "bundledImageFileName": "stickers/LetterCutouts/letter_v2_6.png"
+    },
+    {
+      "id": "2B66A573-0106-57DF-B4CF-594C844A6453",
+      "transform": {
+        "x": 22.093,
+        "y": -95.528,
+        "scale": 0.20146,
+        "rotation": 0.02618,
+        "canvasRefWidth": 362.0
+      },
+      "isFlippedH": false,
+      "isFlippedV": false,
+      "isSlot": false,
+      "isTextLayer": false,
+      "zIndex": 6,
+      "isLocked": true,
+      "bundledImageFileName": "stickers/LetterCutouts/letter_v2_86.png"
+    },
+    {
+      "id": "E4797EE3-22E3-52AA-A62E-D535541C28BA",
+      "transform": {
+        "x": 141.667,
+        "y": -95.528,
+        "scale": 0.19552,
+        "rotation": -0.01745,
+        "canvasRefWidth": 362.0
+      },
+      "isFlippedH": false,
+      "isFlippedV": false,
+      "isSlot": false,
+      "isTextLayer": false,
+      "zIndex": 7,
+      "isLocked": true,
+      "bundledImageFileName": "stickers/LetterCutouts/letter_v2_36.png"
+    },
+    {
+      "id": "4D71CBDB-F075-5745-87AF-C7541CEE9759",
+      "transform": {
+        "x": -59.386,
+        "y": 0.0,
+        "scale": 0.2082,
+        "rotation": -0.03491,
+        "canvasRefWidth": 362.0
+      },
+      "isFlippedH": false,
+      "isFlippedV": false,
+      "isSlot": false,
+      "isTextLayer": false,
+      "zIndex": 8,
+      "isLocked": true,
+      "bundledImageFileName": "stickers/LetterCutouts/letter_v1_75.png"
+    },
+    {
+      "id": "F0028976-BAD1-52C4-92FE-C684B5A8D0FC",
+      "transform": {
+        "x": -15.16,
+        "y": 0.0,
+        "scale": 0.14965,
+        "rotation": 0.02618,
+        "canvasRefWidth": 362.0
+      },
+      "isFlippedH": false,
+      "isFlippedV": false,
+      "isSlot": false,
+      "isTextLayer": false,
+      "zIndex": 9,
+      "isLocked": true,
+      "bundledImageFileName": "stickers/LetterCutouts/letter_v1_61.png"
+    },
+    {
+      "id": "5386B7BE-FC5D-5591-B8CC-3349799DA1F2",
+      "transform": {
+        "x": -130.583,
+        "y": 95.528,
+        "scale": 0.29758,
+        "rotation": 0.03491,
+        "canvasRefWidth": 362.0
+      },
+      "isFlippedH": false,
+      "isFlippedV": false,
+      "isSlot": false,
+      "isTextLayer": false,
+      "zIndex": 10,
+      "isLocked": true,
+      "bundledImageFileName": "stickers/LetterCutouts/letter_v3_30.png"
+    },
+    {
+      "id": "B28CE339-B04B-58E8-A5C8-FC1A55F5EF69",
+      "transform": {
+        "x": -62.871,
+        "y": 95.528,
+        "scale": 0.27654,
+        "rotation": -0.02618,
+        "canvasRefWidth": 362.0
+      },
+      "isFlippedH": false,
+      "isFlippedV": false,
+      "isSlot": false,
+      "isTextLayer": false,
+      "zIndex": 11,
+      "isLocked": true,
+      "bundledImageFileName": "stickers/LetterCutouts/letter_v2_65.png"
+    },
+    {
+      "id": "142ACC98-9595-5F35-9103-3DDA284CDE7D",
+      "transform": {
+        "x": 85.433,
+        "y": 95.528,
+        "scale": 0.18414,
+        "rotation": 0.02618,
+        "canvasRefWidth": 362.0
+      },
+      "isFlippedH": false,
+      "isFlippedV": false,
+      "isSlot": false,
+      "isTextLayer": false,
+      "zIndex": 12,
+      "isLocked": true,
+      "bundledImageFileName": "stickers/LetterCutouts/letter_v2_67.png"
+    },
+    {
+      "id": "9A6B2DEF-F811-563E-9332-A9CB7242A7DC",
+      "transform": {
+        "x": 136.847,
+        "y": 95.528,
+        "scale": 0.2399,
+        "rotation": -0.03491,
+        "canvasRefWidth": 362.0
+      },
+      "isFlippedH": false,
+      "isFlippedV": false,
+      "isSlot": false,
+      "isTextLayer": false,
+      "zIndex": 13,
+      "isLocked": true,
+      "bundledImageFileName": "stickers/LetterCutouts/letter_v3_29.png"
+    },
+    {
+      "id": "86FD6574-6A81-50F5-8914-E39088B25199",
+      "transform": {
+        "x": -141.998,
+        "y": 191.056,
+        "scale": 0.19246,
+        "rotation": -0.03491,
+        "canvasRefWidth": 362.0
+      },
+      "isFlippedH": false,
+      "isFlippedV": false,
+      "isSlot": false,
+      "isTextLayer": false,
+      "zIndex": 14,
+      "isLocked": true,
+      "bundledImageFileName": "stickers/LetterCutouts/letter_v2_41.png"
+    },
+    {
+      "id": "54709FB7-A592-52E2-A6F8-51D3073EE48D",
+      "transform": {
+        "x": -100.558,
+        "y": 191.056,
+        "scale": 0.13973,
+        "rotation": 0.02618,
+        "canvasRefWidth": 362.0
+      },
+      "isFlippedH": false,
+      "isFlippedV": false,
+      "isSlot": false,
+      "isTextLayer": false,
+      "zIndex": 15,
+      "isLocked": true,
+      "bundledImageFileName": "stickers/LetterCutouts/letter_v2_62.png"
+    },
+    {
+      "id": "B604AEBA-6CD6-593E-A422-4578F6803ED1",
+      "transform": {
+        "x": 16.371,
+        "y": 191.056,
+        "scale": 0.19016,
+        "rotation": -0.01745,
+        "canvasRefWidth": 362.0
+      },
+      "isFlippedH": false,
+      "isFlippedV": false,
+      "isSlot": false,
+      "isTextLayer": false,
+      "zIndex": 16,
+      "isLocked": true,
+      "bundledImageFileName": "stickers/LetterCutouts/letter_v1_48.png"
+    },
+    {
+      "id": "C140E048-A0F6-5BF4-91A6-1C927024CB0D",
+      "transform": {
+        "x": 140.512,
+        "y": 191.056,
+        "scale": 0.20615,
+        "rotation": 0.03491,
+        "canvasRefWidth": 362.0
+      },
+      "isFlippedH": false,
+      "isFlippedV": false,
+      "isSlot": false,
+      "isTextLayer": false,
+      "zIndex": 17,
+      "isLocked": true,
+      "bundledImageFileName": "stickers/LetterCutouts/letter_v1_27.png"
+    },
+    {
+      "id": "8FE7C237-F006-5C24-BF03-B2A89B70CA88",
+      "transform": {
+        "x": 49.78,
+        "y": -191.056,
+        "scale": 0.44136,
+        "rotation": 0.02094,
+        "canvasRefWidth": 362.0
+      },
+      "isFlippedH": false,
+      "isFlippedV": false,
+      "isSlot": true,
+      "isTextLayer": false,
+      "zIndex": 18,
+      "slotId": "8FE7C237-F006-5C24-BF03-B2A89B70CA88",
+      "slotAspectW": 95.86,
+      "slotAspectH": 85.81,
+      "slotShape": "rectangle"
+    },
+    {
+      "id": "771F0DD3-34C0-5A7E-BFAB-2E0C9DCA6794",
+      "transform": {
+        "x": -75.965,
+        "y": -95.528,
+        "scale": 0.30265,
+        "rotation": -0.02443,
+        "canvasRefWidth": 362.0
+      },
+      "isFlippedH": false,
+      "isFlippedV": false,
+      "isSlot": true,
+      "isTextLayer": false,
+      "zIndex": 19,
+      "slotId": "771F0DD3-34C0-5A7E-BFAB-2E0C9DCA6794",
+      "slotAspectW": 65.74,
+      "slotAspectH": 83.8,
+      "slotShape": "rectangle"
+    },
+    {
+      "id": "3A1C5686-059A-5CF3-8DBC-6BDE22D58FEC",
+      "transform": {
+        "x": 82.203,
+        "y": -95.528,
+        "scale": 0.30265,
+        "rotation": 0.02094,
+        "canvasRefWidth": 362.0
+      },
+      "isFlippedH": false,
+      "isFlippedV": false,
+      "isSlot": true,
+      "isTextLayer": false,
+      "zIndex": 20,
+      "slotId": "3A1C5686-059A-5CF3-8DBC-6BDE22D58FEC",
+      "slotAspectW": 65.74,
+      "slotAspectH": 85.81,
+      "slotShape": "rectangle"
+    },
+    {
+      "id": "2ED7DEE4-6710-5C2D-8EA0-0BD10E45EBFB",
+      "transform": {
+        "x": -125.129,
+        "y": 0.0,
+        "scale": 0.34779,
+        "rotation": 0.02269,
+        "canvasRefWidth": 362.0
+      },
+      "isFlippedH": false,
+      "isFlippedV": false,
+      "isSlot": true,
+      "isTextLayer": false,
+      "zIndex": 21,
+      "slotId": "2ED7DEE4-6710-5C2D-8EA0-0BD10E45EBFB",
+      "slotAspectW": 75.54,
+      "slotAspectH": 84.47,
+      "slotShape": "rectangle"
+    },
+    {
+      "id": "7AB5A1B2-DA01-5369-A5F2-74433017BA10",
+      "transform": {
+        "x": 44.225,
+        "y": 0.0,
+        "scale": 0.34779,
+        "rotation": -0.02094,
+        "canvasRefWidth": 362.0
+      },
+      "isFlippedH": false,
+      "isFlippedV": false,
+      "isSlot": true,
+      "isTextLayer": false,
+      "zIndex": 22,
+      "slotId": "7AB5A1B2-DA01-5369-A5F2-74433017BA10",
+      "slotAspectW": 75.54,
+      "slotAspectH": 85.81,
+      "slotShape": "rectangle"
+    },
+    {
+      "id": "7754C076-C807-5F30-94CB-5CD127C3FF41",
+      "transform": {
+        "x": 125.129,
+        "y": 0.0,
+        "scale": 0.34779,
+        "rotation": 0.02443,
+        "canvasRefWidth": 362.0
+      },
+      "isFlippedH": false,
+      "isFlippedV": false,
+      "isSlot": true,
+      "isTextLayer": false,
+      "zIndex": 23,
+      "slotId": "7754C076-C807-5F30-94CB-5CD127C3FF41",
+      "slotAspectW": 75.54,
+      "slotAspectH": 83.13,
+      "slotShape": "rectangle"
+    },
+    {
+      "id": "DE68623C-B3C8-53D5-813D-DF307AB95586",
+      "transform": {
+        "x": 16.299,
+        "y": 95.528,
+        "scale": 0.40307,
+        "rotation": -0.02094,
+        "canvasRefWidth": 362.0
+      },
+      "isFlippedH": false,
+      "isFlippedV": false,
+      "isSlot": true,
+      "isTextLayer": false,
+      "zIndex": 24,
+      "slotId": "DE68623C-B3C8-53D5-813D-DF307AB95586",
+      "slotAspectW": 87.55,
+      "slotAspectH": 85.81,
+      "slotShape": "rectangle"
+    },
+    {
+      "id": "6C9C3345-EEF9-5A96-BF52-FED3EFDA1BF5",
+      "transform": {
+        "x": -44.832,
+        "y": 191.056,
+        "scale": 0.32402,
+        "rotation": 0.02269,
+        "canvasRefWidth": 362.0
+      },
+      "isFlippedH": false,
+      "isFlippedV": false,
+      "isSlot": true,
+      "isTextLayer": false,
+      "zIndex": 25,
+      "slotId": "6C9C3345-EEF9-5A96-BF52-FED3EFDA1BF5",
+      "slotAspectW": 70.38,
+      "slotAspectH": 85.14,
+      "slotShape": "rectangle"
+    },
+    {
+      "id": "BAEA0347-2449-5264-9335-78368BF17A8D",
+      "transform": {
+        "x": 77.574,
+        "y": 191.056,
+        "scale": 0.32402,
+        "rotation": -0.02269,
+        "canvasRefWidth": 362.0
+      },
+      "isFlippedH": false,
+      "isFlippedV": false,
+      "isSlot": true,
+      "isTextLayer": false,
+      "zIndex": 26,
+      "slotId": "BAEA0347-2449-5264-9335-78368BF17A8D",
+      "slotAspectW": 70.38,
+      "slotAspectH": 83.8,
+      "slotShape": "rectangle"
+    }
+  ],
+  "rescalesToCanvas": true
+}

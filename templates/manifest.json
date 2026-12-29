@@ -1,10 +1,46 @@
 {
-  "version": 31,
+  "version": 32,
   "freeTier": {
     "templates": {}
   },
   "baseURL": "https://raw.githubusercontent.com/pksjce/collaj-config/main/templates/",
   "templates": [
+    {
+      "id": "year-recap-grid",
+      "name": "Year Recap Grid",
+      "recipeFile": "year-recap-grid/recipe.json",
+      "thumbnailFile": "year-recap-grid/thumbnail.png",
+      "pageCount": 1,
+      "category": "Year Recap",
+      "tileFile": "year-recap-grid/tile.jpg"
+    },
+    {
+      "id": "twelve-months",
+      "name": "Twelve Months",
+      "recipeFile": "twelve-months/recipe.json",
+      "thumbnailFile": "twelve-months/thumbnail.png",
+      "pageCount": 1,
+      "category": "Year Recap",
+      "tileFile": "twelve-months/tile.jpg"
+    },
+    {
+      "id": "year-in-polaroids",
+      "name": "Year in Polaroids",
+      "recipeFile": "year-in-polaroids/recipe.json",
+      "thumbnailFile": "year-in-polaroids/thumbnail.png",
+      "pageCount": 1,
+      "category": "Year Recap",
+      "tileFile": "year-in-polaroids/tile.jpg"
+    },
+    {
+      "id": "best-of-this-year",
+      "name": "Best of This Year",
+      "recipeFile": "best-of-this-year/recipe.json",
+      "thumbnailFile": "best-of-this-year/thumbnail.png",
+      "pageCount": 1,
+      "category": "Year Recap",
+      "tileFile": "best-of-this-year/tile.jpg"
+    },
     {
       "id": "collecting-stamps",
       "name": "Collecting Stamps",
