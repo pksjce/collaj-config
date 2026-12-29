@@ -1,5 +1,5 @@
 {
-  "version": 32,
+  "version": 33,
   "freeTier": {
     "templates": {}
   },
@@ -13,6 +13,24 @@
       "pageCount": 1,
       "category": "Year Recap",
       "tileFile": "year-recap-grid/tile.jpg"
+    },
+    {
+      "id": "desk-calendar-jan-jun",
+      "name": "Desk Calendar Jan-Jun",
+      "recipeFile": "desk-calendar-jan-jun/recipe.json",
+      "thumbnailFile": "desk-calendar-jan-jun/thumbnail.png",
+      "pageCount": 7,
+      "category": "Year Recap",
+      "tileFile": "desk-calendar-jan-jun/tile.jpg"
+    },
+    {
+      "id": "desk-calendar-jul-dec",
+      "name": "Desk Calendar Jul-Dec",
+      "recipeFile": "desk-calendar-jul-dec/recipe.json",
+      "thumbnailFile": "desk-calendar-jul-dec/thumbnail.png",
+      "pageCount": 7,
+      "category": "Year Recap",
+      "tileFile": "desk-calendar-jul-dec/tile.jpg"
     },
     {
       "id": "twelve-months",
