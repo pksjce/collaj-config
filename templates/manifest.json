@@ -1,5 +1,5 @@
 {
-  "version": 34,
+  "version": 35,
   "freeTier": {
     "templates": {}
   },
@@ -22,6 +22,15 @@
       "pageCount": 1,
       "category": "Year Recap",
       "tileFile": "camera-view/tile.jpg"
+    },
+    {
+      "id": "scrapbook-2026",
+      "name": "2026 Scrapbook",
+      "recipeFile": "scrapbook-2026/recipe.json",
+      "thumbnailFile": "scrapbook-2026/thumbnail.png",
+      "pageCount": 5,
+      "category": "Year Recap",
+      "tileFile": "scrapbook-2026/tile.jpg"
     },
     {
       "id": "desk-calendar-jan-jun",
