@@ -1,5 +1,5 @@
 {
-  "version": 39,
+  "version": 40,
   "freeTier": {
     "templates": {}
   },
@@ -578,6 +578,26 @@
       "category": "Year Recap",
       "tileFile": "december-recap/tile.jpg",
       "canvasSize": "portrait4x5"
+    },
+    {
+      "id": "vision-board-2027",
+      "name": "Vision Board 2027",
+      "recipeFile": "vision-board-2027/recipe.json",
+      "thumbnailFile": "vision-board-2027/thumbnail.png",
+      "pageCount": 1,
+      "category": "Moodboards",
+      "tileFile": "vision-board-2027/tile.jpg",
+      "canvasSize": "story9x16"
+    },
+    {
+      "id": "blue-mood-board",
+      "name": "Blue Mood Board",
+      "recipeFile": "blue-mood-board/recipe.json",
+      "thumbnailFile": "blue-mood-board/thumbnail.png",
+      "pageCount": 1,
+      "category": "Moodboards",
+      "tileFile": "blue-mood-board/tile.jpg",
+      "canvasSize": "story9x16"
     }
   ]
 }
