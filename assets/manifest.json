@@ -1,5 +1,5 @@
 {
-  "version": 40,
+  "version": 41,
   "freeTier": {
     "stickers": {}
   },
@@ -3884,27 +3884,7 @@
         "name": "Dot Art",
         "subfolder": "stickers/DotArt",
         "gridStyle": "square",
-        "files": [
-          "dot_swirl_vine.png",
-          "dot_lace_heart.png",
-          "dot_butterfly_tail.png",
-          "dot_bow_sheer.png",
-          "dot_wings.png",
-          "dot_scroll_corner.png",
-          "dot_cross.png",
-          "dot_butterfly.png",
-          "dot_tiara.png",
-          "dot_rose_full.png",
-          "dot_moon.png",
-          "dot_flourish_s.png",
-          "dot_ornate_cross.png",
-          "dot_rose.png",
-          "dot_swan.png",
-          "dot_birdcage.png",
-          "dot_bow_line.png",
-          "dot_snowflake.png",
-          "dot_calligraphy.png"
-        ],
+        "files": [],
         "names": {
           "dot_swirl_vine.png": "Swirl Vine",
           "dot_lace_heart.png": "Lace Heart",
@@ -3932,24 +3912,7 @@
         "name": "Kaomoji",
         "subfolder": "stickers/Kaomoji",
         "gridStyle": "square",
-        "files": [
-          "kao_bunny.png",
-          "kao_happy.png",
-          "kao_shy.png",
-          "kao_sleepy.png",
-          "kao_winged_heart.png",
-          "kao_butterfly.png",
-          "kao_ribbon.png",
-          "kao_zzz.png",
-          "kao_stardust.png",
-          "kao_music.png",
-          "kao_bunny_hug.png",
-          "kao_cat_hug.png",
-          "jp_daisuki.png",
-          "jp_oyasumi.png",
-          "jp_arigatou.png",
-          "jp_kawaii.png"
-        ],
+        "files": [],
         "names": {
           "kao_bunny.png": "Bunny",
           "kao_happy.png": "Happy",
