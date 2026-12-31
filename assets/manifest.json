@@ -1,5 +1,5 @@
 {
-  "version": 38,
+  "version": 39,
   "freeTier": {
     "stickers": {}
   },
@@ -3811,6 +3811,36 @@
           "city_seoul.png": "Seoul Sticker",
           "city_sydney.png": "Sydney Sticker",
           "city_tokyo.png": "Tokyo Sticker"
+        }
+      },
+      {
+        "id": "fruitWalls",
+        "name": "Fruit Walls",
+        "subfolder": "stickers/FruitWalls",
+        "gridStyle": "square",
+        "files": [
+          "strawberry_wall.png",
+          "strawberry_pile.png",
+          "cherry_wall.png",
+          "cherry_pile.png",
+          "blueberry_wall.png",
+          "blueberry_pile.png",
+          "lemon_wall.png",
+          "lemon_pile.png",
+          "olive_wall.png",
+          "olive_pile.png"
+        ],
+        "names": {
+          "strawberry_wall.png": "Strawberry Wall",
+          "strawberry_pile.png": "Strawberry Pile",
+          "cherry_wall.png": "Cherry Wall",
+          "cherry_pile.png": "Cherry Pile",
+          "blueberry_wall.png": "Blueberry Wall",
+          "blueberry_pile.png": "Blueberry Pile",
+          "lemon_wall.png": "Lemon Wall",
+          "lemon_pile.png": "Lemon Pile",
+          "olive_wall.png": "Olive Wall",
+          "olive_pile.png": "Olive Pile"
         }
       }
     ]

@@ -1,5 +1,5 @@
 {
-  "version": 36,
+  "version": 37,
   "freeTier": {
     "templates": {}
   },
@@ -487,6 +487,86 @@
       "pageCount": 3,
       "category": "Moodboards",
       "tileFile": "red-gingham/tile.jpg",
+      "canvasSize": "portrait4x5"
+    },
+    {
+      "id": "new-york-dump",
+      "name": "New York Dump",
+      "recipeFile": "new-york-dump/recipe.json",
+      "thumbnailFile": "new-york-dump/thumbnail.png",
+      "pageCount": 3,
+      "category": "Travel",
+      "tileFile": "new-york-dump/tile.jpg",
+      "canvasSize": "portrait4x5"
+    },
+    {
+      "id": "paris-dump",
+      "name": "Paris Dump",
+      "recipeFile": "paris-dump/recipe.json",
+      "thumbnailFile": "paris-dump/thumbnail.png",
+      "pageCount": 3,
+      "category": "Travel",
+      "tileFile": "paris-dump/tile.jpg",
+      "canvasSize": "portrait4x5"
+    },
+    {
+      "id": "coffee-diary",
+      "name": "Coffee Diary",
+      "recipeFile": "coffee-diary/recipe.json",
+      "thumbnailFile": "coffee-diary/thumbnail.png",
+      "pageCount": 3,
+      "category": "Weekend",
+      "tileFile": "coffee-diary/tile.jpg",
+      "canvasSize": "portrait4x5"
+    },
+    {
+      "id": "january-so-far",
+      "name": "January So Far",
+      "recipeFile": "january-so-far/recipe.json",
+      "thumbnailFile": "january-so-far/thumbnail.png",
+      "pageCount": 3,
+      "category": "Year Recap",
+      "tileFile": "january-so-far/tile.jpg",
+      "canvasSize": "portrait4x5"
+    },
+    {
+      "id": "cherry-wall",
+      "name": "Cherry Wall",
+      "recipeFile": "cherry-wall/recipe.json",
+      "thumbnailFile": "cherry-wall/thumbnail.png",
+      "pageCount": 3,
+      "category": "Moodboards",
+      "tileFile": "cherry-wall/tile.jpg",
+      "canvasSize": "portrait4x5"
+    },
+    {
+      "id": "blueberry-wall",
+      "name": "Blueberry Wall",
+      "recipeFile": "blueberry-wall/recipe.json",
+      "thumbnailFile": "blueberry-wall/thumbnail.png",
+      "pageCount": 3,
+      "category": "Moodboards",
+      "tileFile": "blueberry-wall/tile.jpg",
+      "canvasSize": "portrait4x5"
+    },
+    {
+      "id": "lemon-wall",
+      "name": "Lemon Wall",
+      "recipeFile": "lemon-wall/recipe.json",
+      "thumbnailFile": "lemon-wall/thumbnail.png",
+      "pageCount": 3,
+      "category": "Moodboards",
+      "tileFile": "lemon-wall/tile.jpg",
+      "canvasSize": "portrait4x5"
+    },
+    {
+      "id": "strawberry-wall",
+      "name": "Strawberry Wall",
+      "recipeFile": "strawberry-wall/recipe.json",
+      "thumbnailFile": "strawberry-wall/thumbnail.png",
+      "pageCount": 3,
+      "category": "Moodboards",
+      "tileFile": "strawberry-wall/tile.jpg",
       "canvasSize": "portrait4x5"
     }
   ]
