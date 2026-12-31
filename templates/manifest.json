@@ -1,5 +1,5 @@
 {
-  "version": 38,
+  "version": 39,
   "freeTier": {
     "templates": {}
   },
@@ -567,6 +567,16 @@
       "pageCount": 3,
       "category": "Moodboards",
       "tileFile": "strawberry-wall/tile.jpg",
+      "canvasSize": "portrait4x5"
+    },
+    {
+      "id": "december-recap",
+      "name": "December Recap",
+      "recipeFile": "december-recap/recipe.json",
+      "thumbnailFile": "december-recap/thumbnail.png",
+      "pageCount": 4,
+      "category": "Year Recap",
+      "tileFile": "december-recap/tile.jpg",
       "canvasSize": "portrait4x5"
     }
   ]
