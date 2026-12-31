@@ -1,0 +1,253 @@
+{
+ "schemaVersion": 1,
+ "name": "2026 Dump",
+ "canvasSize": "portrait4x5",
+ "pageCount": 3,
+ "background": {
+  "solidColor": {
+   "hex": "FCFBF8"
+  }
+ },
+ "pageBackgrounds": [
+  {
+   "solidColor": {
+    "hex": "FCFBF8"
+   }
+  },
+  {
+   "solidColor": {
+    "hex": "FCFBF8"
+   }
+  },
+  {
+   "solidColor": {
+    "hex": "FCFBF8"
+   }
+  }
+ ],
+ "layers": [
+  {
+   "id": "4C7BA7BF-2E23-5185-976D-EBF1EBB1E3CA",
+   "zIndex": 0,
+   "isFlippedH": false,
+   "isFlippedV": false,
+   "isSlot": true,
+   "isTextLayer": false,
+   "transform": {
+    "x": -360.0,
+    "y": 0.0,
+    "scale": 1.666667,
+    "rotation": 0.0,
+    "canvasRefWidth": 360.0
+   },
+   "slotId": "photo-1",
+   "slotAspectW": 360.0,
+   "slotAspectH": 450.0,
+   "slotShape": "rectangle",
+   "groupId": "CCEF538E-1EF4-5507-B07D-6D2245CBD860",
+   "isLayoutGroup": true,
+   "layoutId": "2026-dump",
+   "layoutGap": 0
+  },
+  {
+   "id": "50019E06-4228-5BC4-A90D-2E5B2404EE0C",
+   "zIndex": 1,
+   "isFlippedH": false,
+   "isFlippedV": false,
+   "isSlot": false,
+   "isTextLayer": true,
+   "transform": {
+    "x": -360.0729,
+    "y": 97.6667,
+    "scale": 1.0,
+    "rotation": 0.0,
+    "canvasRefWidth": 360.0
+   },
+   "text": "2026",
+   "fontName": "Anton-Regular",
+   "fontSize": 176.667,
+   "textColor": "F6D9A0",
+   "textWidth": 455.2,
+   "textAlignment": 1,
+   "textBackgroundOpacity": 1.0,
+   "textEffect": {
+    "shadow": "softDrop",
+    "shadowColorHex": "2A2A2A",
+    "shadowOffsetX": 0,
+    "shadowOffsetY": 1,
+    "shadowBlur": 3
+   }
+  },
+  {
+   "id": "139776E2-F775-5B15-BB2C-BCC0566CF2FD",
+   "zIndex": 2,
+   "isFlippedH": false,
+   "isFlippedV": false,
+   "isSlot": true,
+   "isTextLayer": false,
+   "transform": {
+    "x": 0.0,
+    "y": 0.0,
+    "scale": 1.666667,
+    "rotation": 0.0,
+    "canvasRefWidth": 360.0
+   },
+   "slotId": "photo-2",
+   "slotAspectW": 360.0,
+   "slotAspectH": 450.0,
+   "slotShape": "rectangle",
+   "groupId": "286ACB79-E86F-5FCB-9BA2-5425AC7774AF",
+   "isLayoutGroup": true,
+   "layoutId": "2026-dump",
+   "layoutGap": 0
+  },
+  {
+   "id": "599015D6-8499-566B-A8A4-F761173EADC5",
+   "zIndex": 3,
+   "isFlippedH": false,
+   "isFlippedV": false,
+   "isSlot": true,
+   "isTextLayer": false,
+   "transform": {
+    "x": 360.0,
+    "y": 0.0,
+    "scale": 1.666667,
+    "rotation": 0.0,
+    "canvasRefWidth": 360.0
+   },
+   "slotId": "photo-3",
+   "slotAspectW": 360.0,
+   "slotAspectH": 450.0,
+   "slotShape": "rectangle",
+   "groupId": "05DC4739-0326-5ACD-B2F7-34915A7F3FF4",
+   "isLayoutGroup": true,
+   "layoutId": "2026-dump",
+   "layoutGap": 0
+  },
+  {
+   "id": "E442C152-7626-5DDB-8953-9B27204D30A0",
+   "zIndex": 4,
+   "isFlippedH": false,
+   "isFlippedV": false,
+   "isSlot": false,
+   "isTextLayer": false,
+   "transform": {
+    "x": -10.0,
+    "y": -51.6667,
+    "scale": 1.207462,
+    "rotation": 0.10472,
+    "canvasRefWidth": 360.0
+   },
+   "bundledImageFileName": "stickers/TechStickers/tech_04.png"
+  },
+  {
+   "id": "3CE3417C-B153-5F17-9033-6C648983E179",
+   "zIndex": 5,
+   "isFlippedH": false,
+   "isFlippedV": false,
+   "isSlot": true,
+   "isTextLayer": false,
+   "transform": {
+    "x": -45.5269,
+    "y": -45.6815,
+    "scale": 0.632716,
+    "rotation": 0.10472,
+    "canvasRefWidth": 360.0
+   },
+   "slotId": "camera-screen",
+   "slotAspectW": 136.667,
+   "slotAspectH": 116.0,
+   "slotShape": "rectangle",
+   "groupId": "286ACB79-E86F-5FCB-9BA2-5425AC7774AF",
+   "isLayoutGroup": true,
+   "layoutId": "2026-dump",
+   "layoutGap": 0
+  },
+  {
+   "id": "B59B81C7-02A1-5A00-9FC2-FAC5F0C4F269",
+   "zIndex": 6,
+   "isFlippedH": false,
+   "isFlippedV": false,
+   "isSlot": false,
+   "isTextLayer": false,
+   "transform": {
+    "x": 456.6667,
+    "y": 151.6667,
+    "scale": 0.650229,
+    "rotation": 0.13963,
+    "canvasRefWidth": 360.0
+   },
+   "bundledImageFileName": "stickers/LaceBows/lacebows_19.png"
+  },
+  {
+   "id": "F6DD7859-298F-550E-B106-151B6CD4C412",
+   "zIndex": 7,
+   "isFlippedH": false,
+   "isFlippedV": false,
+   "isSlot": false,
+   "isTextLayer": false,
+   "transform": {
+    "x": 190.0,
+    "y": 95.0,
+    "scale": 0.743827,
+    "rotation": -0.12217,
+    "canvasRefWidth": 360.0
+   },
+   "embeddedImageData": "iVBORw0KGgoAAAANSUhEUgAAAd0AAAJYCAYAAAAnqDyYAAAHY0lEQVR42u3VMQEAAAjDMMC/5yGBiy+R0KedJAUAvBsJAMB0AcB0AQDTBQDTBQDTBQBMFwBMFwAwXQAwXQAwXQDAdAHAdAEA0wUA0wUA0wUATBcATBcAMF0AMF0AMF0AwHQBwHQBANMFANMFANMFAEwXAEwXADBdADBdADBdAMB0AcB0AQDTBQDTBQDTBQBMFwBMFwAwXQAwXQAwXQDAdAHAdAEA0wUA0wUA0wUATBcATBcAMF0AMF0AMF0AwHQBwHQBANMFANMFANMFAEwXAEwXADBdADBdADBdAMB0AcB0AQDTBQDTBQDTBQBMFwBMFwAwXQAwXQAwXQDAdAHAdAEA0wUA0wUA0wUATBcATBcAMF0AMF0AMF0AwHQBwHQBANMFANMFANMFAEwXAEwXADBdADBdADBdAMB0AcB0AQDTBQDTBQDTBQBMFwBMFwAwXQAwXQAwXQDAdAHAdAEA0wUA0wUA0wUATBcATBcAMF0AMF0AMF0AwHQBwHQBANMFANMFANMFAEwXAEwXADBdADBdADBdAMB0AcB0AQDTBQDTBQDTBQBMFwBMFwAwXQAwXQAwXQDAdAHAdAEA0wUA0wUA0wUATBcATBcAMF0AMF0AMF0AwHQBwHQBANMFANMFANMFAEwXAEwXADBdADBdADBdAMB0AcB0AQDTBQDTBQDTBQBMFwBMFwAwXQAwXQAwXQDAdAHAdAEA0wUA0wUA0wUATBcATBcAMF0AMF0AMF0AwHQBwHQBANMFANMFANMFAEwXAEwXADBdADBdADBdAMB0AcB0AQDTBQDTBQDTBQBMFwBMFwAwXQAwXQAwXQDAdAHAdAEA0wUA0wUA0wUATBcATBcAMF0AMF0AMF0AwHQBwHQBANMFANMFANMFAEwXAEwXADBdADBdADBdAMB0AcB0AQDTBQDTBQDTBQBMFwBMFwAwXQAwXQAwXQDAdAHAdAEA0wUA0wUA0wUATBcATBcAMF0AMF0AMF0AwHQBwHQBANMFANMFANMFAEwXAEwXADBdADBdADBdAMB0AcB0AQDTBQDTBQDTBQBMFwBMFwAwXQAwXQAwXQDAdAHAdAEA0wUA0wUA0wUATBcATBcATFcCADBdADBdAMB0AcB0AcB0AQDTBQDTBQBMFwBMFwBMFwAwXQAwXQDAdAHAdAHAdAEA0wUA0wUATBcATBcATBcAMF0AMF0AwHQBwHQBwHQBANMFANMFAEwXAEwXAEwXADBdADBdAMB0AcB0AcB0AQDTBQDTBQBMFwBMFwBMFwAwXQAwXQDAdAHAdAHAdAEA0wUA0wUATBcATBcATBcAMF0AMF0AwHQBwHQBwHQBANMFANMFAEwXAEwXAEwXADBdADBdAMB0AcB0AcB0AQDTBQDTBQBMFwBMFwBMFwAwXQAwXQDAdAHAdAHAdAEA0wUA0wUATBcATBcATBcAMF0AMF0AwHQBwHQBwHQBANMFANMFAEwXAEwXAEwXADBdADBdAMB0AcB0AcB0AQDTBQDTBQBMFwBMFwBMFwAwXQAwXQDAdAHAdAHAdAEA0wUA0wUATBcATBcATBcAMF0AMF0AwHQBwHQBwHQBANMFANMFAEwXAEwXAEwXADBdADBdAMB0AcB0AcB0AQDTBQDTBQBMFwBMFwBMFwAwXQAwXQDAdAHAdAHAdAEA0wUA0wUATBcATBcATBcAMF0AMF0AwHQBwHQBwHQBANMFANMFAEwXAEwXAEwXADBdADBdAMB0AcB0AcB0AQDTBQDTBQBMFwBMFwBMFwAwXQAwXQDAdAHAdAHAdAEA0wUA0wUATBcATBcATBcAMF0AMF0AwHQBwHQBwHQBANMFANMFAEwXAEwXAEwXADBdADBdAMB0AcB0AcB0AQDTBQDTBQBMFwBMFwBMFwAwXQAwXQDAdAHAdAHAdAEA0wUA0wUATBcATBcATBcAMF0AMF0AwHQBwHQBwHQBANMFANMFAEwXAEwXAEwXADBdADBdAMB0AcB0AcB0AQDTBQDTBQBMFwBMFwBMFwAwXQAwXQDAdAHAdAHAdAEA0wUA0wUATBcATBcATBcAMF0AMF0AwHQBwHQBwHQBANMFANMFAEwXAEwXAEwXADBdADBdAMB0AcB0AcB0AQDTBQDTBQBMFwBMFwBMFwAwXQAwXQDAdAHAdAHAdAEA0wUA0wUA05UAAEwXAEwXADBdADBdADBdAMB0AcB0AQDTBQDTBQDTBQBMFwBMFwAwXQAwXQAwXQDAdAHAdAEA0wUA0wUA0wUATBcATBcAMF0AMF0AMF0AwHQBwHQBANMFANMFANMFAEwXAEwXADBdADBdADBdAMB0AcB0AQDTBQDTBQDTBQBMFwBMFwAwXQAwXQAwXQDAdAHAdAEA0wUA0wUA0wUATBcATBcAMF0AMF0AMF0AwHQBwHQBANMFANMFANMFAEwXAEwXADBdADBdADBdAMB0AcB0AQDTBQDTBQDTBQBMFwBMFwAwXQAwXQAwXQDAdAHAdAEA0wUA0wUA0wUATBcATBcAuC1XAQist0b+zAAAAABJRU5ErkJggg==",
+   "colorBoxHex": "FFFFFF"
+  },
+  {
+   "id": "B6EEEEE7-6ED9-5741-8F9B-C9331C2D64FB",
+   "zIndex": 8,
+   "isFlippedH": false,
+   "isFlippedV": false,
+   "isSlot": true,
+   "isTextLayer": false,
+   "transform": {
+    "x": 188.2938,
+    "y": 81.1044,
+    "scale": 0.66358,
+    "rotation": -0.12217,
+    "canvasRefWidth": 360.0
+   },
+   "slotId": "polaroid",
+   "slotAspectW": 143.333,
+   "slotAspectH": 156.667,
+   "slotShape": "rectangle",
+   "groupId": "05DC4739-0326-5ACD-B2F7-34915A7F3FF4",
+   "isLayoutGroup": true,
+   "layoutId": "2026-dump",
+   "layoutGap": 0
+  },
+  {
+   "id": "811C2F76-2884-5EC7-AA5E-E176BBFD6DAF",
+   "zIndex": 9,
+   "isFlippedH": false,
+   "isFlippedV": false,
+   "isSlot": false,
+   "isTextLayer": true,
+   "transform": {
+    "x": -35.5405,
+    "y": 145.9734,
+    "scale": 1.0,
+    "rotation": -0.06981,
+    "canvasRefWidth": 360.0
+   },
+   "text": "one last dump",
+   "fontName": "Sacramento-Regular",
+   "fontSize": 61.667,
+   "textColor": "FFF6E4",
+   "textWidth": 298.4,
+   "textAlignment": 1,
+   "textBackgroundOpacity": 1.0,
+   "textEffect": {
+    "shadow": "softDrop",
+    "shadowColorHex": "2A2A2A",
+    "shadowOffsetX": 0,
+    "shadowOffsetY": 1,
+    "shadowBlur": 3
+   }
+  }
+ ],
+ "rescalesToCanvas": true
+}

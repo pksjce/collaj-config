@@ -1,5 +1,5 @@
 {
-  "version": 35,
+  "version": 36,
   "freeTier": {
     "templates": {}
   },
@@ -418,6 +418,76 @@
       "pageCount": 1,
       "category": "Bookish",
       "tileFile": "phone-diptych/tile.jpg"
+    },
+    {
+      "id": "2026-dump",
+      "name": "2026 Dump",
+      "recipeFile": "2026-dump/recipe.json",
+      "thumbnailFile": "2026-dump/thumbnail.png",
+      "pageCount": 3,
+      "category": "Year Recap",
+      "tileFile": "2026-dump/tile.jpg",
+      "canvasSize": "portrait4x5"
+    },
+    {
+      "id": "aqua-splash",
+      "name": "Aqua Splash",
+      "recipeFile": "aqua-splash/recipe.json",
+      "thumbnailFile": "aqua-splash/thumbnail.png",
+      "pageCount": 3,
+      "category": "Travel",
+      "tileFile": "aqua-splash/tile.jpg",
+      "canvasSize": "portrait4x5"
+    },
+    {
+      "id": "matcha-dump",
+      "name": "Matcha Dump",
+      "recipeFile": "matcha-dump/recipe.json",
+      "thumbnailFile": "matcha-dump/thumbnail.png",
+      "pageCount": 3,
+      "category": "Weekend",
+      "tileFile": "matcha-dump/tile.jpg",
+      "canvasSize": "portrait4x5"
+    },
+    {
+      "id": "italy-dump",
+      "name": "Italy Dump",
+      "recipeFile": "italy-dump/recipe.json",
+      "thumbnailFile": "italy-dump/thumbnail.png",
+      "pageCount": 3,
+      "category": "Travel",
+      "tileFile": "italy-dump/tile.jpg",
+      "canvasSize": "portrait4x5"
+    },
+    {
+      "id": "brown-era",
+      "name": "Brown Era",
+      "recipeFile": "brown-era/recipe.json",
+      "thumbnailFile": "brown-era/thumbnail.png",
+      "pageCount": 3,
+      "category": "Moodboards",
+      "tileFile": "brown-era/tile.jpg",
+      "canvasSize": "portrait4x5"
+    },
+    {
+      "id": "garden-party",
+      "name": "Garden Party",
+      "recipeFile": "garden-party/recipe.json",
+      "thumbnailFile": "garden-party/thumbnail.png",
+      "pageCount": 3,
+      "category": "Moodboards",
+      "tileFile": "garden-party/tile.jpg",
+      "canvasSize": "portrait4x5"
+    },
+    {
+      "id": "red-gingham",
+      "name": "Red Gingham",
+      "recipeFile": "red-gingham/recipe.json",
+      "thumbnailFile": "red-gingham/thumbnail.png",
+      "pageCount": 3,
+      "category": "Moodboards",
+      "tileFile": "red-gingham/tile.jpg",
+      "canvasSize": "portrait4x5"
     }
   ]
 }
