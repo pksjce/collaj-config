@@ -1,0 +1,348 @@
+{
+ "schemaVersion": 1,
+ "name": "Outfit Details",
+ "canvasSize": "portrait3x4",
+ "pageCount": 1,
+ "background": {
+  "texture": {
+   "name": "leather_brown_stitched"
+  }
+ },
+ "pageBackgrounds": [
+  {
+   "texture": {
+    "name": "leather_brown_stitched"
+   }
+  }
+ ],
+ "layers": [
+  {
+   "id": "45A711CD-A7D7-5C79-8A79-DBBC2CF821DE",
+   "zIndex": 0,
+   "isFlippedH": false,
+   "isFlippedV": false,
+   "isSlot": true,
+   "isTextLayer": false,
+   "transform": {
+    "x": 0.0,
+    "y": -160.0,
+    "scale": 1.666667,
+    "rotation": 0.0,
+    "canvasRefWidth": 360.0
+   },
+   "slotId": "photo-top",
+   "slotAspectW": 360.0,
+   "slotAspectH": 160.0,
+   "slotShape": "rectangle",
+   "slotInnerScale": 1.0
+  },
+  {
+   "id": "0CF52740-3173-51FD-8341-045A733DC12A",
+   "zIndex": 1,
+   "isFlippedH": false,
+   "isFlippedV": false,
+   "isSlot": false,
+   "isTextLayer": false,
+   "transform": {
+    "x": -108.0,
+    "y": -4.0,
+    "scale": 0.398148,
+    "rotation": 0.0,
+    "canvasRefWidth": 360.0
+   },
+   "embeddedImageData": "iVBORw0KGgoAAAANSUhEUgAAAQIAAAFUCAIAAABA+qXtAAACn0lEQVR42u3TQREAMAjAsDH/QrCHAjDBj0RC7xpd+eC2LwHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwgAdgAbAA2ABuADcAGYAOwAdgAbAA2ABuADcAGYAOwAdgAbAA2ABuADcAGYAOwAdgAbAA2ABuADcAGYAOwAdgAbAA2ABuADcAGYAOwAdgAbAA2ABuADcAGYAOwAdgAbAA2ABuADcAGYAOwAdgAbAA2ABuADcAGYAOwAdgAbAA2ABuADcAGYAOwAdgAbAA2ABuADcAGYAOwAWwbs0oFQGNaWdQAAAAASUVORK5CYII=",
+   "colorBoxHex": "FFF1A8"
+  },
+  {
+   "id": "542B9BD6-4793-54B0-AAE9-3762CA75DA7B",
+   "zIndex": 2,
+   "isFlippedH": false,
+   "isFlippedV": false,
+   "isSlot": false,
+   "isTextLayer": false,
+   "transform": {
+    "x": 0.0,
+    "y": -4.0,
+    "scale": 0.398148,
+    "rotation": 0.0,
+    "canvasRefWidth": 360.0
+   },
+   "embeddedImageData": "iVBORw0KGgoAAAANSUhEUgAAAQIAAAFUCAIAAABA+qXtAAACn0lEQVR42u3TQREAMAjAsDH/QrCHAjDBj0RC7xpd+eC2LwHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwgAdgAbAA2ABuADcAGYAOwAdgAbAA2ABuADcAGYAOwAdgAbAA2ABuADcAGYAOwAdgAbAA2ABuADcAGYAOwAdgAbAA2ABuADcAGYAOwAdgAbAA2ABuADcAGYAOwAdgAbAA2ABuADcAGYAOwAdgAbAA2ABuADcAGYAOwAdgAbAA2ABuADcAGYAOwAdgAbAA2ABuADcAGYAOwAWwbs0oFQGNaWdQAAAAASUVORK5CYII=",
+   "colorBoxHex": "FFF1A8"
+  },
+  {
+   "id": "A44E1EDC-7703-590A-BD20-CB4A31A945C1",
+   "zIndex": 3,
+   "isFlippedH": false,
+   "isFlippedV": false,
+   "isSlot": false,
+   "isTextLayer": false,
+   "transform": {
+    "x": 108.0,
+    "y": -4.0,
+    "scale": 0.398148,
+    "rotation": 0.0,
+    "canvasRefWidth": 360.0
+   },
+   "embeddedImageData": "iVBORw0KGgoAAAANSUhEUgAAAQIAAAFUCAIAAABA+qXtAAACn0lEQVR42u3TQREAMAjAsDH/QrCHAjDBj0RC7xpd+eC2LwHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwANgAbgA3ABmADsAHYAGwgAdgAbAA2ABuADcAGYAOwAdgAbAA2ABuADcAGYAOwAdgAbAA2ABuADcAGYAOwAdgAbAA2ABuADcAGYAOwAdgAbAA2ABuADcAGYAOwAdgAbAA2ABuADcAGYAOwAdgAbAA2ABuADcAGYAOwAdgAbAA2ABuADcAGYAOwAdgAbAA2ABuADcAGYAOwAdgAbAA2ABuADcAGYAOwAWwbs0oFQGNaWdQAAAAASUVORK5CYII=",
+   "colorBoxHex": "FFF1A8"
+  },
+  {
+   "id": "BD9EB4D5-C23E-5BBF-A2E1-FA4F495AE3F6",
+   "zIndex": 4,
+   "isFlippedH": false,
+   "isFlippedV": false,
+   "isSlot": true,
+   "isTextLayer": false,
+   "transform": {
+    "x": -108.0,
+    "y": -4.0,
+    "scale": 0.385802,
+    "rotation": 0.0,
+    "canvasRefWidth": 360.0
+   },
+   "slotId": "photo-left",
+   "slotAspectW": 83.333,
+   "slotAspectH": 110.667,
+   "slotShape": "rectangle",
+   "slotInnerScale": 1.0
+  },
+  {
+   "id": "02407028-65B8-5E5D-AD42-4C6B853FD54E",
+   "zIndex": 5,
+   "isFlippedH": false,
+   "isFlippedV": false,
+   "isSlot": true,
+   "isTextLayer": false,
+   "transform": {
+    "x": 0.0,
+    "y": -4.0,
+    "scale": 0.385802,
+    "rotation": 0.0,
+    "canvasRefWidth": 360.0
+   },
+   "slotId": "photo-middle",
+   "slotAspectW": 83.333,
+   "slotAspectH": 110.667,
+   "slotShape": "rectangle",
+   "slotInnerScale": 1.0
+  },
+  {
+   "id": "1162EF74-0B00-53D6-ABE2-8838F41FF471",
+   "zIndex": 6,
+   "isFlippedH": false,
+   "isFlippedV": false,
+   "isSlot": true,
+   "isTextLayer": false,
+   "transform": {
+    "x": 108.0,
+    "y": -4.0,
+    "scale": 0.385802,
+    "rotation": 0.0,
+    "canvasRefWidth": 360.0
+   },
+   "slotId": "photo-right",
+   "slotAspectW": 83.333,
+   "slotAspectH": 110.667,
+   "slotShape": "rectangle",
+   "slotInnerScale": 1.0
+  },
+  {
+   "id": "03832866-1CF4-5A1B-B3D5-1D5FB7D5F817",
+   "zIndex": 7,
+   "isFlippedH": false,
+   "isFlippedV": false,
+   "isSlot": true,
+   "isTextLayer": false,
+   "transform": {
+    "x": 0.0,
+    "y": 160.0,
+    "scale": 1.666667,
+    "rotation": 0.0,
+    "canvasRefWidth": 360.0
+   },
+   "slotId": "photo-bottom",
+   "slotAspectW": 360.0,
+   "slotAspectH": 160.0,
+   "slotShape": "rectangle",
+   "slotInnerScale": 1.0
+  },
+  {
+   "id": "B99D59F4-AE48-5531-B3BC-963D2367A890",
+   "zIndex": 8,
+   "isFlippedH": false,
+   "isFlippedV": false,
+   "isSlot": false,
+   "isTextLayer": true,
+   "transform": {
+    "x": -107.9245,
+    "y": 63.3333,
+    "scale": 1.0,
+    "rotation": 0.0,
+    "canvasRefWidth": 360.0
+   },
+   "text": "Outfit",
+   "fontName": "PlusJakartaSans-Regular",
+   "fontSize": 9.667,
+   "textColor": "FFF1A8",
+   "textWidth": 33.0,
+   "textAlignment": 1,
+   "textBackgroundOpacity": 1.0
+  },
+  {
+   "id": "6AB0E307-A427-52AC-85A5-8003691A6B33",
+   "zIndex": 9,
+   "isFlippedH": false,
+   "isFlippedV": false,
+   "isSlot": false,
+   "isTextLayer": true,
+   "transform": {
+    "x": -0.0104,
+    "y": 63.3333,
+    "scale": 1.0,
+    "rotation": 0.0,
+    "canvasRefWidth": 360.0
+   },
+   "text": "Details",
+   "fontName": "PlusJakartaSans-Regular",
+   "fontSize": 9.667,
+   "textColor": "FFF1A8",
+   "textWidth": 37.4,
+   "textAlignment": 1,
+   "textBackgroundOpacity": 1.0
+  },
+  {
+   "id": "FF0D1DFB-9B95-57F3-BFF4-DA502D432C1A",
+   "zIndex": 10,
+   "isFlippedH": false,
+   "isFlippedV": false,
+   "isSlot": false,
+   "isTextLayer": true,
+   "transform": {
+    "x": 108.0469,
+    "y": 63.3333,
+    "scale": 1.0,
+    "rotation": 0.0,
+    "canvasRefWidth": 360.0
+   },
+   "text": "Extras",
+   "fontName": "PlusJakartaSans-Regular",
+   "fontSize": 9.667,
+   "textColor": "FFF1A8",
+   "textWidth": 33.9,
+   "textAlignment": 1,
+   "textBackgroundOpacity": 1.0
+  },
+  {
+   "id": "50491AD7-C2AF-5B34-9F32-49FF9603560D",
+   "zIndex": 11,
+   "isFlippedH": false,
+   "isFlippedV": false,
+   "isSlot": false,
+   "isTextLayer": true,
+   "transform": {
+    "x": -165.4725,
+    "y": -27.3203,
+    "scale": 1.0,
+    "rotation": -0.13963,
+    "canvasRefWidth": 360.0
+   },
+   "text": "\u2605",
+   "fontName": "PlusJakartaSans-Regular",
+   "fontSize": 19.167,
+   "textColor": "FFF1A8",
+   "textWidth": 28.4,
+   "textAlignment": 1,
+   "textBackgroundOpacity": 1.0
+  },
+  {
+   "id": "9ACCECFC-C3F9-5437-B905-9310FDF2F7F8",
+   "zIndex": 12,
+   "isFlippedH": false,
+   "isFlippedV": false,
+   "isSlot": false,
+   "isTextLayer": true,
+   "transform": {
+    "x": 165.393,
+    "y": 22.6645,
+    "scale": 1.0,
+    "rotation": 0.20944,
+    "canvasRefWidth": 360.0
+   },
+   "text": "\u2605",
+   "fontName": "PlusJakartaSans-Regular",
+   "fontSize": 18.333,
+   "textColor": "FFF1A8",
+   "textWidth": 27.2,
+   "textAlignment": 1,
+   "textBackgroundOpacity": 1.0
+  },
+  {
+   "id": "CA4EBFFE-0681-571C-96D9-BF718F333889",
+   "zIndex": 13,
+   "isFlippedH": false,
+   "isFlippedV": false,
+   "isSlot": false,
+   "isTextLayer": true,
+   "transform": {
+    "x": 0.0066,
+    "y": -70.0025,
+    "scale": 1.0,
+    "rotation": -0.10472,
+    "canvasRefWidth": 360.0
+   },
+   "text": "\u2605",
+   "fontName": "PlusJakartaSans-Regular",
+   "fontSize": 9.167,
+   "textColor": "FFF1A8",
+   "textWidth": 13.6,
+   "textAlignment": 1,
+   "textBackgroundOpacity": 1.0
+  },
+  {
+   "id": "397EF287-2EEE-50F9-A1FF-19BF0C116DB7",
+   "zIndex": 14,
+   "isFlippedH": false,
+   "isFlippedV": false,
+   "isSlot": false,
+   "isTextLayer": true,
+   "transform": {
+    "x": 54.4341,
+    "y": 6.8431,
+    "scale": 1.0,
+    "rotation": 0.24435,
+    "canvasRefWidth": 360.0
+   },
+   "text": "\u2605",
+   "fontName": "PlusJakartaSans-Regular",
+   "fontSize": 11.667,
+   "textColor": "FFF1A8",
+   "textWidth": 17.3,
+   "textAlignment": 1,
+   "textBackgroundOpacity": 1.0
+  },
+  {
+   "id": "0455510D-D822-581C-B7A6-FE227E65E77F",
+   "zIndex": 15,
+   "isFlippedH": false,
+   "isFlippedV": false,
+   "isSlot": false,
+   "isTextLayer": true,
+   "transform": {
+    "x": -54.1228,
+    "y": 61.352,
+    "scale": 1.0,
+    "rotation": -0.20944,
+    "canvasRefWidth": 360.0
+   },
+   "text": "\u2605",
+   "fontName": "PlusJakartaSans-Regular",
+   "fontSize": 10.833,
+   "textColor": "FFF1A8",
+   "textWidth": 16.1,
+   "textAlignment": 1,
+   "textBackgroundOpacity": 1.0
+  }
+ ],
+ "rescalesToCanvas": true
+}

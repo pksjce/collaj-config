@@ -1,5 +1,5 @@
 {
-  "version": 40,
+  "version": 41,
   "freeTier": {
     "templates": {}
   },
@@ -598,6 +598,16 @@
       "category": "Moodboards",
       "tileFile": "blue-mood-board/tile.jpg",
       "canvasSize": "story9x16"
+    },
+    {
+      "id": "outfit-details",
+      "name": "Outfit Details",
+      "recipeFile": "outfit-details/recipe.json",
+      "thumbnailFile": "outfit-details/thumbnail.png",
+      "pageCount": 1,
+      "category": "Moodboards",
+      "tileFile": "outfit-details/tile.jpg",
+      "canvasSize": "portrait3x4"
     }
   ]
 }
