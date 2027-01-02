@@ -1,5 +1,5 @@
 {
-  "version": 42,
+  "version": 43,
   "freeTier": {
     "templates": {}
   },
@@ -608,6 +608,16 @@
       "category": "Moodboards",
       "tileFile": "outfit-details/tile.jpg",
       "canvasSize": "portrait3x4"
+    },
+    {
+      "id": "travel-stamps",
+      "name": "Travel Stamps",
+      "recipeFile": "travel-stamps/recipe.json",
+      "thumbnailFile": "travel-stamps/thumbnail.png",
+      "pageCount": 5,
+      "category": "Travel",
+      "tileFile": "travel-stamps/tile.jpg",
+      "canvasSize": "portrait4x5"
     }
   ]
 }
